@@ -1,0 +1,2752 @@
+{
+ "generated": "2026-12-11T15:20:15+00:00",
+ "window": {
+  "from": "2026-12-03",
+  "to": "2026-12-11"
+ },
+ "topics": [
+  {
+   "id": "ph",
+   "label": "Pulmonary hypertension",
+   "colour": "violet"
+  },
+  {
+   "id": "hfpef",
+   "label": "HFpEF",
+   "colour": "teal"
+  },
+  {
+   "id": "tr",
+   "label": "Tricuspid regurgitation",
+   "colour": "amber"
+  },
+  {
+   "id": "haemo",
+   "label": "Invasive haemodynamics",
+   "colour": "blue"
+  },
+  {
+   "id": "advhf",
+   "label": "Advanced heart failure",
+   "colour": "rose"
+  }
+ ],
+ "journal_count": 67,
+ "articles": [
+  {
+   "pmid": "43148625",
+   "title": "Multiparametric Echocardiographic Screening for Pulmonary Hypertension in PVDOMICS",
+   "authors": [
+    "Morcos G",
+    "Zaeske A",
+    "Wang K",
+    "Astavans A",
+    "Abidov A",
+    "Beck G",
+    "Erzurum S",
+    "Franz RP",
+    "Hemnes A",
+    "Finet JE",
+    "Hill NS",
+    "Horn E",
+    "Jellis C",
+    "Kim J",
+    "King W",
+    "Kwon D",
+    "Larive AB",
+    "Leopold JA",
+    "Park MM",
+    "Rosenzweig EB",
+    "Rischard FP",
+    "Hassoun PM",
+    "Mathai SC",
+    "Mukherjee M",
+    "PVDOMICS Study Group"
+   ],
+   "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+   "journal_abbrev": "J Am Soc Echocardiogr",
+   "ta": "J Am Soc Echocardiogr",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Tricuspid regurgitation velocity (TRV) is central to echocardiographic screening of pulmonary hypertension (PH), yet thresholds are constrained by measurement variability and phenotypic overlap, particularly in mild disease. Although contemporary guidelines recommend multiparametric assessment, the diagnostic contribution of complementary right heart measures has not been quantitatively defined."
+    },
+    {
+     "label": "METHODS",
+     "text": "We studied 868 participants from the Pulmonary Vascular Disease Phenomics (PVDOMICS) cohort with paired echocardiography and right heart catheterization (RHC). PH was defined as mean pulmonary artery pressure (mPAP) >20 mmHg, and mild PH as 20< mPAP ≤25 mmHg. Diagnostic performance of TRV thresholds (≥2.7, ≥2.8, and ≥2.9 m/s) was assessed. Multivariable ridge regression models incorporating TRV ≥2.8 m/s with all pairwise combinations of six right heart echocardiographic variables were evaluated. Models were evaluated within World Symposium on Pulmonary Hypertension (WSPH) groups. Discrimination was assessed using area under the curve (AUC) and compared using DeLong testing."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Echo-PASP correlated modestly with RHC-PASP in mild PH (r=0.28), whereas continuous TRV remained a strong discriminator of PH (AUC 0.88). Increasing TRV thresholds improved specificity (0.61-0.82) with reduced sensitivity (0.89-0.80), without improving discrimination. TRV ≥2.8 m/s yielded an AUC 0.788, however ≥2.9 m/s did not improve performance (ΔAUC +0.004, p=0.698). The addition of two right heart parameters to TRV ≥2.8 m/s significantly improved discrimination across all combinations (AUC 0.852-0.879; ΔAUC +0.064 to +0.091; all p< 0.001), with fractional area change included in each of the highest-performing models. WSPH-stratified analyses demonstrated significant multiparametric improvement across subtypes, with distinct right heart parameters contributing to top-performing models."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "Adjustment of TRV thresholds alone provides limited incremental diagnostic value, whereas a multiparametric echocardiographic approach incorporating right heart structural and functional measures significantly improves discrimination for RHC-confirmed PH. These findings provide quantitative support for contemporary guideline recommendations emphasizing integration of complementary right heart parameters over threshold escalation for echocardiographic PH screening."
+    }
+   ],
+   "conclusion": "Adjustment of TRV thresholds alone provides limited incremental diagnostic value, whereas a multiparametric echocardiographic approach incorporating right heart structural and functional measures significantly improves discrimination for RHC-confirmed PH. These findings provide quantitative support for contemporary guideline recommendations emphasizing integration of complementary right heart parameters over threshold escalation for echocardiographic PH screening.",
+   "doi": "10.1016/j.echo.2026.11.020",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148625/",
+   "url": "https://doi.org/10.1016/j.echo.2026.11.020",
+   "topics": [
+    "ph",
+    "tr",
+    "haemo"
+   ],
+   "kind": "Original research",
+   "family": "Other cardiology & physiology"
+  },
+  {
+   "pmid": "43157023",
+   "title": "Influence of pulmonary hypertension on lung transplantation survival and graft laterality in interstitial lung disease",
+   "authors": [
+    "Stacel T",
+    "Lawson C",
+    "Piekarska ML",
+    "Pokora I",
+    "Timek TA",
+    "Girgis RE",
+    "Murphy ET"
+   ],
+   "journal": "JHLT open",
+   "journal_abbrev": "JHLT Open",
+   "ta": "JHLT Open",
+   "date": "2026-11-12",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Pulmonary hypertension (PH) frequently complicates interstitial lung diseases (ILD) and increases lung transplantation (LTx) complexity. However, the impact of PH severity on post-transplant survival and its interaction with the transplant procedure remain incompletely defined. We evaluated whether PH modifies the association between transplant strategy and survival in ILD patients undergoing LTx."
+    },
+    {
+     "label": "METHODS",
+     "text": "This is a retrospective, single-center cohort study of all consecutive adults with ILD undergoing LTx between 2012 and 2024 (n = 237) at Corewell Health in Grand Rapids, Michigan, USA. Recipients were stratified by mean pulmonary artery pressure (mPAP): <20 mmHg, 20 to 35 mmHg, >35 mmHg. Baseline characteristics, perioperative management, outcomes, and survival were analyzed. Survival was further evaluated using multivariable Cox proportional hazards models including continuous mPAP, transplant procedure, intraoperative veno-arterial ECMO (VA-ECMO), cardiac output (CO), and pulmonary capillary wedge pressure (PCWP); a second model additionally included primary graft dysfunction grade 3 (PGD3)."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Increasing mPAP was associated with worse pulmonary hemodynamics: higher pulmonary vascular resistance (PVR), PCWP, and lower CO (all p < 0.0001), greater oxygen requirements (p = 0.013), and higher Lung Allocation Score (p = 0.001). Early survival was comparable across mPAP strata. Multivariable analysis demonstrated a significant interaction between continuous mPAP and transplant procedure (p = 0.017), indicating that association between mPAP and survival differed by transplant strategy. Covariate-adjusted analyses showed progressively greater survival differences favoring bilateral LTx with increasing mPAP, whereas CO, PCWP, VA-ECMO use, and PGD3 were not independently associated with survival."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "In this retrospective single-center cohort, the association between mPAP and post-transplant survival differed according to transplant procedure. Adjusted survival differences favoring bilateral LTx became more pronounced at higher mPAP. These findings should be interpreted as associations and require validation in larger multicenter cohorts."
+    }
+   ],
+   "conclusion": "In this retrospective single-center cohort, the association between mPAP and post-transplant survival differed according to transplant procedure. Adjusted survival differences favoring bilateral LTx became more pronounced at higher mPAP. These findings should be interpreted as associations and require validation in larger multicenter cohorts.",
+   "doi": "10.1016/j.jhlto.2026.100736",
+   "pmc": "PMC13845534",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157023/",
+   "url": "https://doi.org/10.1016/j.jhlto.2026.100736",
+   "topics": [
+    "ph",
+    "haemo",
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43135214",
+   "title": "Diagnostic Accuracy of Echocardiographic Right Ventricular Systolic Pressure and Tricuspid Regurgitation Velocity in Estimating Elevated Pulmonary Pressures: A Multicenter Retrospective Cohort Study",
+   "authors": [
+    "Dao N",
+    "Johnson S",
+    "Synn A",
+    "Mukherjee M",
+    "Quesada L",
+    "Hassan SM",
+    "Kalhan R",
+    "Cuttica M",
+    "Estépar RSJ",
+    "Waxman A",
+    "Rahaghi F",
+    "Washko G"
+   ],
+   "journal": "CHEST pulmonary",
+   "journal_abbrev": "CHEST Pulm",
+   "ta": "CHEST Pulm",
+   "date": "2026-08-22",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Echocardiography is widely used to screen for pulmonary hypertension and guide referral for right heart catheterization (RHC). Right ventricular systolic pressure (RVSP) estimates pulmonary arterial systolic pressure (PASP); however, their agreement in a large real-world cohort remains uncertain."
+    },
+    {
+     "label": "RESEARCH QUESTION",
+     "text": "How well do echocardiographic RVSP and tricuspid regurgitation (TR) jet velocity correlate with invasive pulmonary hemodynamics, and how do they compare in detecting elevated mean pulmonary arterial pressure (mPAP)?"
+    },
+    {
+     "label": "STUDY DESIGN AND METHODS",
+     "text": "This was a retrospective, multicenter cohort study of 14,084 adult patients undergoing RHC and echocardiography at 2 academic hospitals in Boston, Massachusetts. Diagnostic comparison was performed on a subset of 7,652 patients in which both RVSP and TR jet were available. Correlation and calibration were assessed using Spearman correlation, linear regression, and Bland-Altman analyses. Diagnostic performance for mPAP > 20 mm Hg and ≥ 35 mm Hg was evaluated using sensitivity, specificity, predictive values, and area under the curve."
+    },
+    {
+     "label": "RESULTS",
+     "text": "The mean age ± SD was 66.6 ± 14.7 years. RVSP and PASP were moderately correlated (ρ = 0.59; P < .001). Regression showed dynamic range compression (slope, 0.63; intercept, 16.6 mm Hg), reflecting overestimation at lower PASP and underestimation at higher PASP. The mean bias was minimal (0.08 mm Hg), but the limits of agreement were wide (± 30 mm Hg). For mPAP > 20 mm Hg, RVSP ≥ 35 mm Hg was more sensitive than TR velocity ≥ 2.8 m/s (72% vs 61%) but less specific (66% vs 78%). For mPAP ≥ 35 mm Hg, RVSP ≥ 50 mm Hg and TR velocity ≥ 3.2 m/s performed similarly (area under the curve, 0.76 vs 0.75)."
+    },
+    {
+     "label": "INTERPRETATION",
+     "text": "Our results show that RVSP showed moderate correlation but calibration error and limited precision relative to invasive PASP. Although RVSP and TR velocity demonstrated fair discrimination for elevated mPAP, RHC remains essential for definitive diagnosis."
+    }
+   ],
+   "conclusion": "Our results show that RVSP showed moderate correlation but calibration error and limited precision relative to invasive PASP. Although RVSP and TR velocity demonstrated fair discrimination for elevated mPAP, RHC remains essential for definitive diagnosis.",
+   "doi": "10.1016/j.chpulm.2026.100298",
+   "pmc": "PMC13832415",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43135214/",
+   "url": "https://doi.org/10.1016/j.chpulm.2026.100298",
+   "topics": [
+    "ph",
+    "tr",
+    "haemo"
+   ],
+   "kind": "Original research",
+   "family": "Respiratory / pulmonary vascular"
+  },
+  {
+   "pmid": "43166453",
+   "title": "STRATIFY-HFpEF: An Outcome-Focused Risk Score to Improve Prognostication in Heart Failure With Preserved Ejection Fraction",
+   "authors": [
+    "Dagan M",
+    "Nanayakkara S",
+    "Beale A",
+    "Bloom J",
+    "Mariani J",
+    "Chan W",
+    "Kaye DM"
+   ],
+   "journal": "JACC. Advances",
+   "journal_abbrev": "JACC Adv",
+   "ta": "JACC Adv",
+   "date": "2026-12-10",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Heart failure with preserved ejection fraction (HFpEF) carries substantial morbidity and mortality, yet tools to guide outcome-focused therapy are lacking."
+    },
+    {
+     "label": "OBJECTIVES",
+     "text": "The authors aimed to develop and validate a risk score build on potentially modifiable domains to stratify patients and support therapeutic risk reclassification."
+    },
+    {
+     "label": "METHODS",
+     "text": "We analyzed 11,873 patients with HFpEF from a large quaternary referral center (2000-2024). HFpEF was defined by left ventricular ejection fraction ≥50% with structural or functional evidence of elevated filling pressures. The primary outcome was all-cause mortality. Cox regression identified modifiable predictors, excluding age and sex. An integer-based risk score (STRATIFY-HFpEF [STRATIFY-heart failure with preserved ejection fraction]) was constructed and internally validated using 500 bootstrap resamples."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Over a median follow-up of 4.7 (2.0-7.7) years, 3,028/11,873 deaths (26% [24.7-26.3]) occurred. STRATIFY-HFpEF comprised 8 actionable variables: left ventricular global longitudinal strain, tricuspid annular plane systolic excursion/right ventricular systolic pressure, hemoglobin, atrial fibrillation, chronic obstructive pulmonary disease, E/e', estimated glomerular filtration rate, and body mass index, with good discrimination (C-statistic 0.71; 95% CI: 0.70-0.72). The integer-based STRATIFY-HFpEF score (0-15 points) stratified patients into low (≤2), intermediate (3-5), and high (≥6) risk categories with clear separation of all-cause mortality on long-term follow-up, log-rank P < 0.001. Each one-category improvement in risk status was associated with a significant reduction in the hazard of all-cause mortality (HR: 0.40; 95% CI: 0.38-0.43), heart failure hospitalization (HR: 0.55; 95% CI: 0.53-0.58), acute atrial fibrillation events (HR: 0.60; 95% CI: 0.56-0.63), and acute renal events (HR: 0.58; 95% CI: 0.55-0.60; all P < 0.001). Discrimination exceeded modified comparator HFpEF scores at 1 year (area under the curve: 0.73 vs 0.63-0.54)."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "STRATIFY-HFpEF is a pragmatic risk score providing outcome-focused prognostic stratification in HFpEF, with potential for longitudinal risk reclassification and HFpEF clinical trial design."
+    }
+   ],
+   "conclusion": "STRATIFY-HFpEF is a pragmatic risk score providing outcome-focused prognostic stratification in HFpEF, with potential for longitudinal risk reclassification and HFpEF clinical trial design.",
+   "doi": "10.1016/j.jacadv.2026.103609",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166453/",
+   "url": "https://doi.org/10.1016/j.jacadv.2026.103609",
+   "topics": [
+    "hfpef",
+    "tr"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43158665",
+   "title": "Successful Pregnancy After Balloon Pulmonary Angioplasty for Antiphospholipid Syndrome-Associated Chronic Thromboembolic Pulmonary Hypertension",
+   "authors": [
+    "Nakamura M",
+    "Sato R",
+    "Sakamoto A",
+    "Mizuno Y",
+    "Ikoma T",
+    "Satoh T",
+    "Suwa K",
+    "Uchida T",
+    "Shimoyama K",
+    "Maekawa Y"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Pregnancy in patients with chronic thromboembolic pulmonary hypertension (CTEPH) is generally discouraged because of the high maternal risk."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "A 36-year-old woman with antiphospholipid syndrome and a history of deep vein thrombosis presented with progressive exertional dyspnea. Transthoracic echocardiography revealed interventricular septal flattening. Ventilation-perfusion scintigraphy revealed mismatched perfusion defects. Right heart catheterization and pulmonary angiography revealed a mean pulmonary artery pressure of 38 mm Hg with bilateral pulmonary artery stenoses consistent with CTEPH. She underwent 8 balloon pulmonary angioplasty (BPA) sessions with riociguat therapy, resulting in marked hemodynamic improvement, with mean pulmonary artery pressure decreasing to 23 mm Hg. Cardiopulmonary exercise testing showed favorable functional recovery. Riociguat was discontinued before pregnancy. Fifteen months after the final BPA session, she achieved a full-term pregnancy and delivered without complications."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "BPA-mediated hemodynamic improvement may enable a successful pregnancy, and cardiopulmonary exercise testing may be useful for evaluating pregnancy suitability in patients with CTEPH."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111231",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158665/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111231",
+   "topics": [
+    "ph",
+    "haemo"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43158669",
+   "title": "Transcatheter Tricuspid Valve Replacement in Hypertrophic Cardiomyopathy and Cardiac Amyloidosis",
+   "authors": [
+    "Chow C",
+    "Don C",
+    "Khaira K"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Tricuspid regurgitation (TR) is prevalent and can be treated with transcatheter tricuspid valve replacement (TTVR). However, it is unclear how TTVR performs in specific cardiomyopathies."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "Patient 1: A 76-year-old man with hypertrophic cardiomyopathy and an implantable cardioverter-defibrillator presented with severe TR due to lead-related valve impingement. He had an uncomplicated TTVR but developed complete heart block 2 weeks postprocedurally. At follow-up, the patient had derived major clinical benefit from the TTVR. Patient 2: An 80-year-old man with hereditary amyloid transthyretin cardiomyopathy and severe TR presented with cardiogenic shock. TTVR was performed without immediate procedural complications. However, the patient had progressive right ventricular failure and a protracted hospital course. He was ultimately transitioned to comfort care and died."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "TTVR was feasible in both patients without intraprocedural complications. However, patient selection and timing for TTVR are important considerations."
+    },
+    {
+     "label": "TAKE-HOME MESSAGES",
+     "text": "Early referral for TTVR, before the onset of significant right ventricular dysfunction, may result in better patient outcomes. The presence of a right ventricular lead does not prohibit TTVR implantation but is a significant factor in patient selection. The rate of conduction abnormalities requiring pacemaker implantation post-TTVR is relatively high."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111390",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158669/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111390",
+   "topics": [
+    "tr",
+    "advhf"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43147879",
+   "title": "N-terminal pro-B-type natriuretic peptide association, reproducibility, and measurability of HFA-PEFF major and minor echocardiographic criteria: insights from the PORTHOS study",
+   "authors": [
+    "Mendes L",
+    "Diaz SO",
+    "Ferreira JP",
+    "Franco F",
+    "Pimenta J",
+    "Gonçalves S",
+    "Timóteo AT",
+    "Pereira JM",
+    "Baptista R",
+    "Gavina C"
+   ],
+   "journal": "European heart journal. Cardiovascular Imaging",
+   "journal_abbrev": "Eur Heart J Cardiovasc Imaging",
+   "ta": "Eur Heart J Cardiovasc Imaging",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "AIMS",
+     "text": "The HFA-PEFF score combines consensus-weighted echocardiographic criteria and natriuretic peptides. We examined whether the major/minor hierarchy was reflected in N-terminal pro-B-type natriuretic peptide (NT-proBNP) associations, assessed reproducibility and measurability, and explored the 2026 European Society of Cardiology (ESC) criteria."
+    },
+    {
+     "label": "METHODS AND RESULTS",
+     "text": "In a selected echocardiographic subcohort of the population-based PORTHOS study, 2077 adults aged ≥50 years in sinus rhythm, with left ventricular ejection fraction ≥50% and no significant valvular disease, were analysed (1808 with NT-proBNP ≥125 pg/mL and/or self-reported prior heart failure (HF); 269 random controls with NT-proBNP <125 pg/mL). Thirteen continuous echocardiographic parameters were examined in separate linear models of log NT-proBNP adjusted for age, sex, estimated glomerular filtration rate, and hypertension. Left atrial volume index (LAVi); standardized β = 0.20, 95% CI 0.14-0.26], average E/e' (β = 0.17, 0.12-0.22) and left ventricular mass index (β = 0.15, 0.10-0.20) were among the strongest; major-weighted septal e' (β = 0.01, -0.04 to 0.06) and relative wall thickness (RWT); β = -0.04, -0.09 to 0.02] showed null or paradoxical associations across analyses. LAVi and E/e' were reproducible and almost universally measurable; RWT was less reproducible and tricuspid regurgitation velocity was measurable in 74%. Among 1198 participants with HF symptoms or signs and no prior diagnosis, 782 (65%) fulfilled ≥1 2026 ESC echocardiographic criterion despite NT-proBNP below age-specific thresholds."
+    },
+    {
+     "label": "CONCLUSION",
+     "text": "Associations with NT-proBNP did not consistently mirror HFA-PEFF weighting. LAVi and E/e' combined relatively strong associations with good reproducibility and measurability, whereas annular e' and RWT showed null or paradoxical associations. This highlights heterogeneity among similarly weighted criteria and supports evaluation of their diagnostic contributions in HF with preserved ejection fraction."
+    }
+   ],
+   "conclusion": "Associations with NT-proBNP did not consistently mirror HFA-PEFF weighting. LAVi and E/e' combined relatively strong associations with good reproducibility and measurability, whereas annular e' and RWT showed null or paradoxical associations. This highlights heterogeneity among similarly weighted criteria and supports evaluation of their diagnostic contributions in HF with preserved ejection fraction.",
+   "doi": "10.1093/ehjci/jeag334",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147879/",
+   "url": "https://doi.org/10.1093/ehjci/jeag334",
+   "topics": [
+    "hfpef",
+    "tr"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43135376",
+   "title": "Simultaneous pericardiectomy, tricuspid valve replacement, and bilateral lung transplantation in cystic fibrosis",
+   "authors": [
+    "Lajoye Q",
+    "Perrier V",
+    "Khan P",
+    "Gallo E",
+    "Macey J",
+    "Labrousse L",
+    "Chevalier B",
+    "Picard F",
+    "Begueret H",
+    "Belveyre T"
+   ],
+   "journal": "JHLT open",
+   "journal_abbrev": "JHLT Open",
+   "ta": "JHLT Open",
+   "date": "2026-11-12",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "This case report describes the management of pre-existing constrictive pericarditis and severe tricuspid regurgitation in a 37-year-old woman with cystic fibrosis listed for high-emergency bilateral lung transplantation. Preoperative assessment showed constrictive hemodynamics, pulmonary hypertension, and pericardial calcifications. She underwent simultaneous bilateral lung transplantation, pericardiectomy, and tricuspid valve replacement using tailored extracorporeal support. Histopathology confirmed chronic fibro-calcific constrictive pericarditis. This case suggests that complex right-sided cardiac disease should not automatically preclude lung transplantation in selected patients managed in high-volume centers."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jhlto.2026.100735",
+   "pmc": "PMC13830943",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43135376/",
+   "url": "https://doi.org/10.1016/j.jhlto.2026.100735",
+   "topics": [
+    "ph",
+    "tr"
+   ],
+   "kind": "Case report",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43158648",
+   "title": "International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts",
+   "authors": [
+    "Angelini A",
+    "Amdani S",
+    "Azeka E",
+    "Baldovini C",
+    "Bansal N",
+    "Billia PF",
+    "Brigiari G",
+    "Coelho-Lima J",
+    "Coutance G",
+    "Fedrigo M",
+    "Fishbein GA",
+    "Goddard M",
+    "Kumar A",
+    "Larsen B",
+    "Lin CY",
+    "Lomasney J",
+    "Maleszewski JJ",
+    "Miller DV",
+    "Nackenhorst MC",
+    "Neil D",
+    "Papappicco CAM",
+    "Roden AC",
+    "Saemann L",
+    "Saghi M",
+    "Sandoval Martinez E",
+    "Sivasubramaniam V",
+    "Tan C",
+    "von der Thüsen J",
+    "Wassilew K",
+    "Berry G",
+    "Expert reviewers:"
+   ],
+   "journal": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+   "journal_abbrev": "J Heart Lung Transplant",
+   "ta": "J Heart Lung Transplant",
+   "date": "2026-11-04",
+   "pub_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "The pathological evaluation of explanted native and allograft hearts provides unique diagnostic, prognostic, and research information, yet approaches to specimen processing, sampling, documentation, and storage remain heterogeneous across transplant centers. To address this unmet need, the International Society for Heart and Lung Transplantation (ISHLT) convened an international multidisciplinary task force of cardiovascular pathologists, cardiologists, transplant surgeons, biologists, immunologists, and experts in biobanking to develop standardized recommendations for the evaluation of hearts removed at transplantation, re-transplantation, or autopsy. The recommendations were informed by a focused expert-led review of the literature, an international ISHLT survey of current pathology and biobanking practices, and a 2-round modified Delphi consensus process. The resulting framework distinguishes Core recommendations, defining a minimum standard applicable across transplant centers, from Enhanced recommendations intended for centers with additional expertise and resources. The document provides practical guidance for specimen handling, gross and histologic examination, disease-specific evaluation, mechanical circulatory support and re-transplantation, post-transplant autopsy assessment, biobanking, clinicopathologic correlation, and ancillary diagnostic investigations. By harmonizing pathological evaluation while accommodating differences in local resources, this Consensus Statement aims to improve diagnostic consistency, facilitate international comparison and multicenter research, and maximize the clinical, educational, and translational value of explanted native and allograft hearts."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.healun.2026.08.022",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158648/",
+   "url": "https://doi.org/10.1016/j.healun.2026.08.022",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Guideline",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43165637",
+   "title": "Clinical trajectories and determinants of 1 year survival in cardiogenic shock: a multistate analysis of the Altshock-ENIGMA registry",
+   "authors": [
+    "Guarnieri G",
+    "Biganzoli G",
+    "Bertaina M",
+    "Maj G",
+    "El Soudany A",
+    "Cucchi D",
+    "Garatti L",
+    "Prota C",
+    "Ravera A",
+    "Briani M",
+    "Iannaccone M",
+    "Pagnesi M",
+    "Dini CS",
+    "Bocchino PP",
+    "Perra F",
+    "Cosentino N",
+    "Pecoraro M",
+    "Frea S",
+    "Sacco A",
+    "Tavazzi G",
+    "Pappalardo F",
+    "Morici N"
+   ],
+   "journal": "ESC heart failure",
+   "journal_abbrev": "ESC Heart Fail",
+   "ta": "ESC Heart Fail",
+   "date": "2026-11-06",
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Survival after cardiogenic shock (CS) begins a vulnerable post-acute clinical trajectory, but the prognostic impact of discharge pathways and medical optimization remains insufficiently understood."
+    },
+    {
+     "label": "PURPOSE",
+     "text": "To characterize 1 year clinical trajectories after CS admission and identify determinants of acute and post-discharge mortality."
+    },
+    {
+     "label": "METHODS",
+     "text": "We analysed 744 patients who were prospectively enrolled in the multicentre Altshock-2 registry and included in the ENIGMA-shock programme. A multistate analysis framework was used to characterize transitions from the index hospitalization to discharge home, rehabilitation, transfer to another acute-care facility, hospice/palliative care, in-hospital death and post-discharge death."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Mortality was 30% at 30 days, 42% at 6 months, and 44% at 1 year, mainly driven by shock severity and end-organ dysfunction. In contrast, among patients discharged alive, mortality was affected by residual vulnerability at the transition of care. Transfer to another acute or subacute facility was associated with higher post-discharge mortality (OR 3.46, 95% CI 1.74-6.86), whereas discharge to rehabilitation was not significantly associated with adjusted 1 year mortality compared with discharge home, despite identifying patients with greater recovery needs. Furthermore, an increase in guideline-directed medical therapy at discharge was independently associated with a significant reduction in post-discharge mortality risk (OR 0.55, 95% CI 0.44-0.70)."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "Among CS survivors, in-hospital outcomes are mainly driven by shock severity and organ hypoperfusion. Among discharged patients, discharge destination and guideline-directed medical therapy optimization were associated with long-term survival, although these associations may reflect patient selection and residual confounding. These hypothesis-generating findings suggest that rehabilitation and medical optimization warrant prospective evaluation as part of structured CS survivorship care."
+    }
+   ],
+   "conclusion": "Among CS survivors, in-hospital outcomes are mainly driven by shock severity and organ hypoperfusion. Among discharged patients, discharge destination and guideline-directed medical therapy optimization were associated with long-term survival, although these associations may reflect patient selection and residual confounding. These hypothesis-generating findings suggest that rehabilitation and medical optimization warrant prospective evaluation as part of structured CS survivorship care.",
+   "doi": "10.1093/eschf/xvag251",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165637/",
+   "url": "https://doi.org/10.1093/eschf/xvag251",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43157984",
+   "title": "Prophylactic Mechanical Circulatory Support for High-Risk Percutaneous Coronary Intervention Without Cardiogenic Shock",
+   "authors": [
+    "Xu L",
+    "Yang L",
+    "Hu B"
+   ],
+   "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+   "journal_abbrev": "Catheter Cardiovasc Interv",
+   "ta": "Catheter Cardiovasc Interv",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Prophylactic mechanical circulatory support during high-risk percutaneous coronary intervention (PCI) aims to prevent hemodynamic deterioration and facilitate revascularization. In patients without cardiogenic shock, evidence for initiating support must be distinguished from comparisons between devices. This focused narrative review examines randomized comparisons, rescue provisions, endpoint definitions, and the relationship between procedural stabilization and patient benefit. BCIS-1 did not demonstrate improvement in its early primary endpoint with planned intra-aortic balloon pumping, although extended follow-up suggested lower mortality. A small randomized trial of prophylactic venoarterial extracorporeal membrane oxygenation reported fewer life-threatening procedural complications without establishing long-term net benefit. CHIP-BCIS3 did not demonstrate improvement in its hierarchical primary outcome with upfront microaxial pump support and raised a concerning secondary mortality signal. PROTECT II and PERSIST III inform device selection rather than the need to initiate support. Because rescue follows deterioration, outcomes in rescue recipients cannot by themselves establish a benefit from earlier implantation. Current evidence does not support routine prophylactic implantation solely on the basis of a high-risk label or reduced ejection fraction. Clinical assessment should integrate anticipated deterioration, device-related harm, feasible rescue, and the applicability of trial evidence. Selective use remains a decision under uncertainty, without a validated implantation threshold."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1002/ccd.71085",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157984/",
+   "url": "https://doi.org/10.1002/ccd.71085",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Review",
+   "family": "Other cardiology & physiology"
+  },
+  {
+   "pmid": "43138789",
+   "title": "The extracellular vesicle-expanded model of heart failure with preserved ejection fraction: A framework for phenotype-specific signaling",
+   "authors": [
+    "Ramoni D",
+    "Balbi C",
+    "Nikolaou PE",
+    "Varga ZV",
+    "Burrello J",
+    "Meyer P",
+    "Liberale L",
+    "Ghigo A",
+    "Barile L"
+   ],
+   "journal": "American journal of physiology. Heart and circulatory physiology",
+   "journal_abbrev": "Am J Physiol Heart Circ Physiol",
+   "ta": "Am J Physiol Heart Circ Physiol",
+   "date": "2026-12-04",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Heart failure with preserved ejection fraction (HFpEF) now accounts for more than half of all heart failure cases and is rising steadily, yet outcomes remain persistently poor. Rather than being driven by a single cardiac pathway, HFpEF reflects the convergence of cardiometabolic, inflammatory, hemodynamic, and multiorgan dysfunction, giving rise to distinct and overlapping phenogroups. The Paulus-Tschöpe paradigm and its later phenogroup-based extensions established that systemic inflammation driven by comorbidities impairs coronary microvascular and myocardial function, but how signals from adipose tissue, liver, immune cells and the endothelium are transmitted to the myocardium in a phenotype-specific manner remains unresolved. We propose that extracellular vesicles (EVs) may help to fill this mechanistic gap. The novelty of this review lies not in proposing EV involvement in HFpEF per se, for which experimental evidence and preliminary observations in patients with HFpEF already exist, but in integrating EV biology into a phenogroup-oriented extension of the Paulus-Tschöpe framework. EVs are stress-responsive carriers whose biogenesis, release, and molecular cargo, including regulatory microRNAs, bioactive lipids, oxidized species, and mitochondrial components, are shaped by the same metabolic and inflammatory insults that drive HFpEF. They can transmit these signals between adipocytes, hepatocytes, immune cells, endothelial cells, and cardiomyocytes, producing cargo-specific downstream effects such as endothelial activation, impaired nitric oxide signaling, fibroblast activation, and mitochondrial and oxidative injury. Evidence from adipose-, endothelial- and immune-cell-derived EVs supports an EV-expanded Paulus-Tschöpe model in which EVs complement cytokines and adipokines as an interorgan communication layer. Whether distinct HFpEF phenogroups are associated with reproducible EV signatures remains untested, but if confirmed, EV cargo could provide both a mechanistic link between cardiometabolic phenotype and myocardial disease and a source of phenotyping biomarkers and therapeutic targets."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1152/ajpheart.90183.2026",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43138789/",
+   "url": "https://doi.org/10.1152/ajpheart.90183.2026",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Review",
+   "family": "Other cardiology & physiology"
+  },
+  {
+   "pmid": "43142328",
+   "title": "Transcatheter Tricuspid Valve Replacement With the EVOQUE System: Bridging CT Planning and Procedural Implantation for the Heart Team",
+   "authors": [
+    "El Hangouche N",
+    "Seshiah P",
+    "Guddeti R",
+    "Hahn RT",
+    "Kodali S",
+    "O'Neill B",
+    "Villablanca P",
+    "Davidson CJ",
+    "Cavalcante JL",
+    "Bapat V",
+    "Wang DD",
+    "Latib A",
+    "Scotti A",
+    "Yadav P",
+    "Fam N",
+    "Adam M",
+    "Kaneko T",
+    "Khalique OK",
+    "Garcia S"
+   ],
+   "journal": "JACC. Cardiovascular imaging",
+   "journal_abbrev": "JACC Cardiovasc Imaging",
+   "ta": "JACC Cardiovasc Imaging",
+   "date": "2026-12-03",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "The EVOQUE system is the first transcatheter replacement valve approved for the treatment of patients with severe, symptomatic tricuspid regurgitation despite medical therapy. Clinical and anatomical patient selection is key for screening, device sizing, and procedural planning. This expert opinion establishes a systematic computed tomographic angiographic (CTA) analysis to assess anatomical suitability. It integrates the patient's anatomical features and EVOQUE system properties into procedural planning and imaging guidance for a safe and effective implantation. In this paper, the authors discuss the optimal CTA acquisition protocol, CTA postprocessing workflow, anatomical suitability for EVOQUE transcatheter tricuspid valve replacement, as well as CTA follow-up postimplantation. The integration of these elements is highly practical for the whole structural team."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jcmg.2026.09.018",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142328/",
+   "url": "https://doi.org/10.1016/j.jcmg.2026.09.018",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Review",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43167208",
+   "title": "Head-to-head comparison of ECPELLA versus VA-ECMO in Acute Myocardial Infarction associated cardiogenic shock: a meta-analysis",
+   "authors": [
+    "Chatzis G",
+    "Syntila S",
+    "Kano F",
+    "Markus B",
+    "Schuett H",
+    "Lapp H",
+    "Goebel B",
+    "Ausbuettel F",
+    "Waechter C",
+    "Schieffer B",
+    "Sassani K"
+   ],
+   "journal": "ESC heart failure",
+   "journal_abbrev": "ESC Heart Fail",
+   "ta": "ESC Heart Fail",
+   "date": "2026-12-11",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND AND AIMS",
+     "text": "Recent research increasingly highlights the importance of extracorporeal veno-arterial membrane oxygenation (VA-ECMO) with (ECpella) or without Impella for the management of refractory cardiogenic shock (CS) resulting from acute myocardial infarction (AMI-CS). Due to the notable lack of large-scale, randomized trials in this patient collective, we aimed to perform a head-to-head comparison of ECPELLA with VA-ECMO in AMI-CS in terms of 30-day survival."
+    },
+    {
+     "label": "METHODS",
+     "text": "This meta-analysis included exclusively studies examining AMI-CS patients undergoing treatment with VA-ECMO with or without Impella. The primary outcome was the 30-day mortality, while secondary outcomes were major bleeding events and ischemic vascular complications."
+    },
+    {
+     "label": "RESULTS",
+     "text": "A total of 13 studies involving 8,288 patients were incorporated into this meta-analysis. The results indicated that the ECpella strategy (2,652 patients) was associated with a significantly reduced 30-day mortality rate when compared to VA-ECMO alone (5,636 patients) ((Relative Risk Ratio (RR) 0.88, Confidence Interval (C.I.) 0.78 to 0.99, p=0.04)), although the use of ECpella led to significantly higher rates of bleeding (RR 1.44, C.I. 1.09 to 1.9, p=0.01) and ischemic complications (RR 1.49, C.I. 1.01 to 2.19, p=0.04). Lactate, age, pH were similar in both groups."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "In this meta-analysis of observational studies, ECpella was associated with lower 30-day mortality compared with VA-ECMO alone, at the expense of increased bleeding and ischemic complications. Given the substantial heterogeneity, potential confounding by indication, and possible immortal time bias, these findings should be considered hypothesis-generating and require confirmation in prospective randomized studies."
+    }
+   ],
+   "conclusion": "In this meta-analysis of observational studies, ECpella was associated with lower 30-day mortality compared with VA-ECMO alone, at the expense of increased bleeding and ischemic complications. Given the substantial heterogeneity, potential confounding by indication, and possible immortal time bias, these findings should be considered hypothesis-generating and require confirmation in prospective randomized studies.",
+   "doi": "10.1093/eschf/xvag303",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167208/",
+   "url": "https://doi.org/10.1093/eschf/xvag303",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43164278",
+   "title": "Efficacy of a low-energy diet for improving functional status in obesity-related HFpEF: a randomised controlled trial",
+   "authors": [
+    "Ayton SL",
+    "Bilak J",
+    "Asad M",
+    "Soltani F",
+    "Pan J",
+    "Parke K",
+    "Suleman S",
+    "Puranik A",
+    "Ronaasen B",
+    "Squire IB",
+    "Yates T",
+    "Davies M",
+    "Miller CA",
+    "Rider O",
+    "Levelt E",
+    "Gulsin GS",
+    "Brady EM",
+    "McCann GP"
+   ],
+   "journal": "ESC heart failure",
+   "journal_abbrev": "ESC Heart Fail",
+   "ta": "ESC Heart Fail",
+   "date": "2026-12-10",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "INTRODUCTION",
+     "text": "Obesity-related heart failure with preserved ejection fraction (HFpEF) is associated with poor functional capacity and quality of life, which may be improved with weight loss achieved using a low-energy meal replacement plan (MRP)."
+    },
+    {
+     "label": "METHODS",
+     "text": "Pragmatic multi-centre, open-label randomised controlled trial (NCT05887271). Prospectively recruited participants with obesity and clinically stable HFpEF (ejection fraction >45%) were randomised to a 12-week MRP (∼810 kcal/day) or standard care. Cardio-metabolic assessment was completed at baseline and 12 weeks. The primary endpoint was six-minute walk distance and key secondary endpoints included Kansas City Cardiomyopathy Questionnaire (KCCQ)-12 score, N-terminal pro-brain-natriuretic peptide levels and magnetic resonance imaging-derived cardiac remodelling."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Of the 62 participants randomised, 51 participants completed 12-week follow up (25 in the MRP arm and 26 standard care). For completers mean age was 73.1±9.3 years, 41% female, 94% white ethnicity and median BMI 36.9 (33.8, 43.5) kg/m2. Mean percentage weight loss was 10.4±4.9% with MRP vs 2.5±4.7% with standard care. Mean change in six-minute walk distance was 25.5±35.9m vs 21.0±44.5m, respectively (adjusted difference = 1.88, 95% confidence interval [CI] -23.0 to 26.7; p=0.88). Mean change in KCCQ-12 summary score was 17.3±12.7 points with MRP vs 4.1±16.1 points with standard care (adjusted difference = 13.2, 95% CI 3.48 to 22.9; p=0.009). Cardio-metabolic variables showed no significant improvement with MRP."
+    },
+    {
+     "label": "CONCLUSION",
+     "text": "A low-energy MRP in obesity-related HFpEF induced significant weight loss. It did not improve functional exercise capacity compared to standard care, although the trial was underpowered. There was a clinically significant improvement in quality of life."
+    }
+   ],
+   "conclusion": "A low-energy MRP in obesity-related HFpEF induced significant weight loss. It did not improve functional exercise capacity compared to standard care, although the trial was underpowered. There was a clinically significant improvement in quality of life.",
+   "doi": "10.1093/eschf/xvag308",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164278/",
+   "url": "https://doi.org/10.1093/eschf/xvag308",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43159139",
+   "title": "Liver stiffness reflects multisystem disease burden in adult congenital heart disease",
+   "authors": [
+    "Westhoff-Bleck M",
+    "Garlichs J",
+    "Linhorst K",
+    "Deterding K",
+    "Silber-Peest AS",
+    "Uehlein S",
+    "Boethig D",
+    "Bauersachs J",
+    "Löffler F"
+   ],
+   "journal": "European journal of heart failure",
+   "journal_abbrev": "Eur J Heart Fail",
+   "ta": "Eur J Heart Fail",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND AND AIMS",
+     "text": "Congestive hepatopathy is increasingly recognized in adult congenital heart disease (ACHD), yet its systemic implications beyond liver involvement remain poorly defined. We aimed to evaluate liver stiffness (LS) across a broad ACHD cohort and to investigate its association with cardiac, metabolic, immunological, and hematological biomarkers."
+    },
+    {
+     "label": "METHODS AND RESULTS",
+     "text": "In this single-centre cross-sectional study, 724 ACHD patients (mean age 38.8 ± 12.6 years; 46.7% female) underwent LS assessment by Vibration-Controlled Transient Elastography. Owing to the absence of established cut-offs, LS was analysed across tertile, quartile, and quintile distributions. Multivariate models assessed independent associations between LS and non-hepatic (Model A) and hepatic parameters (Model B). LS increased with disease complexity and was highest in patients with Fontan circulation, pulmonary hypertension, and right-sided congenital lesions. Across all strata, LS was independently associated with NT-pro B-type natriuretic peptide, reduced HDL-Cholesterol, impaired renal function, elevated Haemoglobin A1c, and lower platelet counts. At higher LS levels, additional associations with immune markers, including Immunoglobulin G, monocyte-to-lymphocyte ratio (≥9.2 kPa), and lymphocytopenia (≥10.3 kPa), were observed.Liver-related predictors included bilirubin, gamma-glutamyl transferase, and cholinesterase. Among non-invasive scores, the aspartate aminotransferase to platelet ratio index (APRI score) demonstrated the strongest and most consistent association with LS.In the highest LS quintile, Fontan patients exhibited significantly higher LS and cholestatic markers, but a distinct immune-hematological profile compared with Non-Fontan patients."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "In ACHD LS reflects multisystem disease burden, encompassing cardiac dysfunction, metabolic dysregulation, and immune alterations. These findings support broader integration of LS assessment in ACHD."
+    }
+   ],
+   "conclusion": "In ACHD LS reflects multisystem disease burden, encompassing cardiac dysfunction, metabolic dysregulation, and immune alterations. These findings support broader integration of LS assessment in ACHD.",
+   "doi": "10.1093/ejhf/xuag358",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159139/",
+   "url": "https://doi.org/10.1093/ejhf/xuag358",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43158667",
+   "title": "Pulmonary Artery Intimal Sarcoma Masquerading as Pulmonary Embolism: PET/CT Without Increased Uptake and Surgical Resection",
+   "authors": [
+    "Jia K",
+    "Yang Q",
+    "Li X",
+    "Liao B"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Pulmonary artery intimal sarcoma (PAIS) is a rare intravascular malignancy that frequently mimics pulmonary embolism (PE), resulting in diagnostic difficulty and poor outcomes when managed nonoperatively."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "A 67-year-old man presented with chronic exertional dyspnea. Transthoracic echocardiography and computed tomography (CT) pulmonary angiography were consistent with PE, whereas positron emission tomography/CT demonstrated no increased intratumoral fluorodeoxyglucose uptake in the main pulmonary artery mass, consistent with a metabolic defect; however, malignancy could not be excluded. The patient underwent complete surgical resection of the pulmonary artery mass, and pathology confirmed PAIS."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "The patient recovered uneventfully and was discharged on postoperative day 7. Follow-up transthoracic echocardiography revealed no residual mass, with only mild pulmonary regurgitation and no clinical symptoms. Given the patient's refusal of adjuvant chemotherapy, no further systemic therapy was administered. The patient has remained clinically stable at follow-up."
+    },
+    {
+     "label": "TAKE-HOME MESSAGES",
+     "text": "PAIS can mimic PE, and the mass can show no increased intratumoral fluorodeoxyglucose uptake on positron emission tomography/CT, posing significant diagnostic challenges. In localized PAIS, surgical resection can provide definitive diagnosis and potentially curative treatment."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111346",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158667/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111346",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43163809",
+   "title": "Rare but Clinically Consequential Pulmonary Vascular Warning Phenotype After Adult Allogeneic Hematopoietic Stem Cell Transplantation",
+   "authors": [
+    "Shen K",
+    "Han JL",
+    "Fu HX",
+    "Zhang YY",
+    "Kong Y",
+    "Han W",
+    "Wang JZ",
+    "Wang Y",
+    "Chen H",
+    "Chen YH",
+    "Zhao XY",
+    "Chang YJ",
+    "Xu LP",
+    "Sun YQ",
+    "Huang XJ",
+    "Zhang XH"
+   ],
+   "journal": "Pulmonary circulation",
+   "journal_abbrev": "Pulm Circ",
+   "ta": "Pulm Circ",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Pulmonary vascular abnormalities after allogeneic hematopoietic stem cell transplantation (allo-HSCT) may identify high-risk recipients before invasive hemodynamic assessment. We retrospectively screened 14,197 adult allo-HSCT recipients treated between 2010 and 2025. A pulmonary vascular warning phenotype (PVWP) required at least one prespecified computed tomography (CT) abnormality and one echocardiographic abnormality during the same cardiopulmonary episode and within 14 days. All 65 recipients with PVWP established within 180 days were compared with 195 matched recipients without PVWP. The detected early PVWP proportion was 0.46% (95% confidence interval [CI], 0.35%-0.58%). PVWP was identified a mean of 61.5 days after transplantation; mean CT pulmonary artery diameter was 34.8 mm and mean estimated pulmonary artery systolic pressure was 46.6 mmHg. Among recipients eligible for day-180 landmark analysis, PVWP was associated with inferior overall survival (hazard ratio, 13.65; 95% CI, 3.85-48.40) and higher cause-specific nonrelapse mortality (NRM; hazard ratio, 28.51; 95% CI, 3.56-228.09). Myelodysplastic syndrome and delayed neutrophil engraftment were associated with PVWP. Among recipients with PVWP, 64/65 (98.5%) had left ventricular ejection fraction ≥ 50%; clinical records documented pleural effusion, interlobular septal thickening, and ground-glass changes in 26.2%, 20.0%, and 18.5%, respectively. Concordant CT and echocardiographic abnormalities identified a rare subgroup with markedly increased mortality. PVWP may help prioritize specialist assessment, supportive or cause-directed care, and invasive hemodynamic evaluation."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1002/pul2.70477",
+   "pmc": "PMC13850067",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163809/",
+   "url": "https://doi.org/10.1002/pul2.70477",
+   "topics": [
+    "haemo"
+   ],
+   "kind": "Original research",
+   "family": "Respiratory / pulmonary vascular"
+  },
+  {
+   "pmid": "43164801",
+   "title": "New Onset Intraoperative Atrial Fibrillation and Worsening Right Ventricular Function During LVAD Implantation",
+   "authors": [
+    "Mirrakhimov AE"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "IMAGE(S)",
+     "text": "Transesophageal echocardiography demonstrating dynamic right ventricular (RV) dysfunction during atrial fibrillation after durable left ventricular assist device implantation."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "A 61-year-old man undergoing HeartMate 3 implantation developed atrial fibrillation with profound hypokalemia, worsening RV function, rising right atrial pressure, and escalating vasoactive requirements. Initial internal cardioversion was unsuccessful. After potassium and magnesium correction, cardioversion restored sinus rhythm with immediate improvement in RV performance and right atrial pressure."
+    },
+    {
+     "label": "TAKE-HOME MESSAGES",
+     "text": "In the vulnerable postleft ventricular assist device RV, atrial contraction and atrioventricular synchrony may be hemodynamically important. Reversible arrhythmogenic triggers should be corrected promptly."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111108",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164801/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111108",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43160593",
+   "title": "Impact of New Heart Transplant Centers on Transplant Outcomes and Recipient Demographics",
+   "authors": [
+    "Zhang A",
+    "Zhang C",
+    "Quintero P",
+    "Grandin EW",
+    "Oseran A",
+    "Ho J",
+    "Hyland P",
+    "Upshaw J",
+    "Sabe M",
+    "Fleming L",
+    "Guardino C",
+    "Wadhera R",
+    "Tsukioka Y",
+    "Aguilar L",
+    "Delgado A",
+    "Maffioletti L",
+    "Breed J",
+    "Kai M",
+    "Garan AR"
+   ],
+   "journal": "Journal of cardiac failure",
+   "journal_abbrev": "J Card Fail",
+   "ta": "J Card Fail",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Heart transplant (HT) is a critical therapy - US HT volumes are increasing, but waitlists and demand remain. Initiation of new transplant centers may increase access, but impact on regional transplant volume and outcomes remain unclear."
+    },
+    {
+     "label": "OBJECTIVES",
+     "text": "Evaluate impact of new HT centers on regional transplant volume, waitlist time and mortality, post-transplant mortality, and transplant recipient demographics."
+    },
+    {
+     "label": "METHODS",
+     "text": "Retrospective analysis of Scientific Registry of Transplant Recipients data identifying new and re-activated HT centers from 2010 to 2023. Demographic variables were compared using t-tests and Chi-squared tests. Multivariable-adjusted Poisson mixed effects, case-mix-adjusted marginal competing risk, and case-mix-adjusted Cox models assessed associations between regional center activity and HT volume, waitlist outcomes, and post-transplant mortality."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Regional transplant volume increased annually (RR 1.03 [1.02, 1.05]), whereas prior-year addition of new (RR 1.00 [0.97, 1.04]) or reactivated centers (RR 1.00 [0.93, 1.08]) was not associated with volume. New centers were associated with a decreased chance of transplant (sHR 0.96, 95% CI [0.92, 0.99]) and slightly increased waitlist mortality (sHR 1.05, 95% CI [1.03, 1.07]) for the region. No association was found between 1-year post-transplant mortality and number of new centers while center reactivation was associated with improved post-transplant mortality. Patients transplanted at new centers were older, more likely to be Black, more often in ICU prior to transplant, and less likely privately insured."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "New HT center launch or re-activation may expand HT access to previously underserved patients. Similar post-transplant outcomes were observed, allaying concerns that new center launches might negatively impact outcomes."
+    }
+   ],
+   "conclusion": "New HT center launch or re-activation may expand HT access to previously underserved patients. Similar post-transplant outcomes were observed, allaying concerns that new center launches might negatively impact outcomes.",
+   "doi": "10.1016/j.cardfail.2026.12.007",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43160593/",
+   "url": "https://doi.org/10.1016/j.cardfail.2026.12.007",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43158660",
+   "title": "Impact of Genotype on Peri-Aortic Ventricular Tachycardia Ablation Outcomes",
+   "authors": [
+    "Uetake S",
+    "Nakamura T",
+    "Alahwany SH",
+    "Togashi D",
+    "Katsume Y",
+    "Davogustto GE",
+    "Yoneda ZT",
+    "Richardson TD",
+    "Kanagasundram AN",
+    "Stevenson WG",
+    "Tandri H"
+   ],
+   "journal": "JACC. Clinical electrophysiology",
+   "journal_abbrev": "JACC Clin Electrophysiol",
+   "ta": "JACC Clin Electrophysiol",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Peri-aortic ventricular tachycardia (VT) is a common arrhythmic manifestation in nonischemic cardiomyopathy (NICM), particularly among patients harboring lamin a/c or titin (LMNA or TTN) mutations. The influence of genotype on ablation outcomes in this subset remains poorly defined."
+    },
+    {
+     "label": "OBJECTIVES",
+     "text": "This study aims to evaluate the impact of LMNA and TTN mutations on substrate characteristics and procedural outcomes in peri-aortic VT ablation."
+    },
+    {
+     "label": "METHODS",
+     "text": "We retrospectively analyzed 45 patients with NICM with peri-aortic VT who underwent ablation and had genetic testing. Patients were stratified into mutation-positive (LMNA/TTN, n = 15) and mutation-negative (n = 30) groups. Substrate distribution, procedural success, and clinical outcomes were compared."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Mutation-positive patients exhibited more advanced heart failure (NYHA functional class ≥III: 46.7% vs 6.7%; P < 0.01) and higher atrial fibrillation prevalence (73.3% vs 40.0%; P < 0.05). Unipolar voltage mapping suggested more extensive and potentially deeper intramural substrate in the basal anteroseptum (100% vs 76.9%; P = 0.099). Acute success of endocardial ablation was significantly lower in mutation-positive patients (20.0% vs 63.3%; P = 0.006), with reduced VT suppression even after adjunctive strategies (60.0% vs 93.3%; P = 0.011)."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "LMNA and TTN mutations may be associated with more complex and potentially deeper peri-aortic substrates and poorer ablation outcomes. Genotypic profiling should inform procedural planning in patients with NICM undergoing VT ablation."
+    }
+   ],
+   "conclusion": "LMNA and TTN mutations may be associated with more complex and potentially deeper peri-aortic substrates and poorer ablation outcomes. Genotypic profiling should inform procedural planning in patients with NICM undergoing VT ablation.",
+   "doi": "10.1016/j.jacep.2026.10.028",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158660/",
+   "url": "https://doi.org/10.1016/j.jacep.2026.10.028",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43158139",
+   "title": "Cardiothoracic Surgery STAT Response Team: A Novel Paradigm in Resuscitative Care",
+   "authors": [
+    "Sperry AE",
+    "Olia SE",
+    "Quinn MF",
+    "Hoenisch K",
+    "Gray-DeAngelis K",
+    "Catalano MA",
+    "Lawrence K",
+    "Biscotti M",
+    "Usman A",
+    "Cevasco M",
+    "Gordon EK",
+    "Gutsche JT",
+    "Acker MA",
+    "Desai ND"
+   ],
+   "journal": "Journal of the American Heart Association",
+   "journal_abbrev": "J Am Heart Assoc",
+   "ta": "J Am Heart Assoc",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Rapid response teams are broadly used to facilitate evaluation of deteriorating patients; for patients requiring specialized cardiothoracic surgical support, such teams are not well described. This study presents our novel institutional cardiothoracic surgery emergency response model, \"CT Surgery STAT,\" to demonstrate the importance of cardiothoracic surgeon involvement in resuscitative care systems."
+    },
+    {
+     "label": "METHODS",
+     "text": "Activation of CT-STAT triggers deployment of a 24-hour in-house team for service lines throughout the hospital to seek immediate in-person cardiothoracic surgical support, bypassing a formal consult. From September 2020 to January 2025, 551 CT-STATs were activated. Alert times and locations were prospectively recorded, and individual patient details retrospectively collected. Cross-sectional analysis was performed to describe patterns in CT-STAT volume, indications, interventions, trends in speed of deployment, and short-term outcomes."
+    },
+    {
+     "label": "RESULTS",
+     "text": "CT-STAT was consistently highly used, with a mean of 31.6 alerts per quarter (SD 6.7), and over one-third (34.8%) occurring after hours. Alerts were called throughout the hospital, most frequently by the emergency department (20.5%) and cardiology (19.4%). Indications were most often in-hospital cardiac arrest (56.3%), and extracorporeal membrane oxygenation was the most common intervention (33.7%). Median time from alert to venoarterial extracorporeal membrane oxygenation flow initiation was 27 minutes (interquartile range, 19-38), which trended faster over the study period."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "The CT Surgery STAT system at our institution presents a novel paradigm in critical care that integrates cardiothoracic surgical teams into emergency bedside resuscitation. This model serves as a replicable example at the frontier of cardiothoracic surgery, demonstrating how programs may expand, stay relevant, and support critically ill patient care."
+    }
+   ],
+   "conclusion": "The CT Surgery STAT system at our institution presents a novel paradigm in critical care that integrates cardiothoracic surgical teams into emergency bedside resuscitation. This model serves as a replicable example at the frontier of cardiothoracic surgery, demonstrating how programs may expand, stay relevant, and support critically ill patient care.",
+   "doi": "10.1161/JAHA.126.051597",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158139/",
+   "url": "https://doi.org/10.1161/JAHA.126.051597",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Circulation / AHA"
+  },
+  {
+   "pmid": "43154214",
+   "title": "Pulmonary Thromboendoarterectomy with Moderate Hypothermia and Retrograde Cerebral Protection: Hemodynamic Outcomes Comparable to Deep Hypothermic Arrest",
+   "authors": [
+    "Cain MT",
+    "Bashian EJ",
+    "Park SY",
+    "O'Shea TF",
+    "Le H",
+    "Hay-Arthur E",
+    "Teman NR",
+    "Bull T",
+    "Hoffman JRH"
+   ],
+   "journal": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+   "journal_abbrev": "J Heart Lung Transplant",
+   "ta": "J Heart Lung Transplant",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Pulmonary thromboendarterectomy (PTE), the definitive treatment for chronic thromboembolic pulmonary hypertension (CTEPH), is traditionally performed using deep hypothermic circulatory arrest (DHCA) but moderate hypothermic circulatory arrest (MHCA) at 28°C with retrograde cerebral perfusion (RCP) may preserve outcomes, improve neurologic protection, and reduce operative times. We retrospectively reviewed PTEs performed between December 2018 to December 2025 and stratified patients undergoing surgery for CTEPH or chronic thromboembolic disease (CTED) by cerebral protection strategy: DHCA (18°C, no RCP) vs MHCA (28°C with RCP). Ninety-seven patients underwent PTE (DHCA: n=40; MHCA with RCP: n=57), with MHCA with RCP associated with shorter operative times (cardiopulmonary bypass (154 vs 273 minutes, P<0.001), circulatory arrest times (36 vs 46 minutes, P=0.002), total operative times (262 vs 390 minutes, P<0.001) and lengths of stay (ICU (5 vs 7 days, P=0.007) and hospital length of stay (10 vs 12 days, P=0.01)). Both groups demonstrated substantial improvement in pulmonary hemodynamics, with similar postoperative pulmonary vascular resistance (3.0 vs 3.2 Wood units, P=0.51), similar rates of strokes, (MHCA patients 2, DHCA patients 0, p=0.23), and in-hospital mortality (3.5% vs 0%, P=0.23). MHCA with RCP may be reasonable alternative to DHCA, although larger prospective studies are needed."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.healun.2026.11.027",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154214/",
+   "url": "https://doi.org/10.1016/j.healun.2026.11.027",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43154086",
+   "title": "Targeting ACSS2 Reduces Vascular Remodeling in Hypoxic Pulmonary Hypertension",
+   "authors": [
+    "Liu Y",
+    "Ma K",
+    "Chen Z",
+    "Qu T",
+    "Du Q",
+    "Zhang C",
+    "Wang E",
+    "Shen Z",
+    "Chen P",
+    "Zhang R"
+   ],
+   "journal": "JACC. Basic to translational science",
+   "journal_abbrev": "JACC Basic Transl Sci",
+   "ta": "JACC Basic Transl Sci",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Hypoxia increased lipid droplet accumulation in pulmonary artery smooth muscle cells. Acetyl-CoA synthetase 2 (ACSS2) promoted lipid droplet accumulation, pulmonary artery smooth muscle cell proliferation, and migration. Under hypoxia, ACSS2 showed increased nuclear localization and promoted histone H3 lysine 9 acetylation at the retinoic acid receptor responder protein 2 promoter. This regulation increased chemerin production and downstream chemerin chemokine-like receptor 1 signaling. In hypoxic rats, inhibition of ACSS2 or chemerin chemokine-like receptor 1 reduced lipid accumulation in pulmonary arteries and pulmonary vascular remodeling. These findings suggest that ACSS2 contributes to hypoxic pulmonary hypertension and may serve as a potential therapeutic target."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jacbts.2026.101771",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154086/",
+   "url": "https://doi.org/10.1016/j.jacbts.2026.101771",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43150552",
+   "title": "Cardiovascular-Kidney-Liver-Metabolic Overlap and Finerenone in Heart Failure with Preserved Ejection Fraction",
+   "authors": [
+    "Ostrominski JW",
+    "Claggett BL",
+    "Desai AS",
+    "Jhund PS",
+    "Henderson A",
+    "Lam CSP",
+    "Senni M",
+    "Shah SJ",
+    "Voors AA",
+    "Zannad F",
+    "Pitt B",
+    "Amarante F",
+    "Schloemer P",
+    "Hofmeister L",
+    "Brinker M",
+    "McMurray JJV",
+    "Solomon SD",
+    "Vaduganathan M"
+   ],
+   "journal": "European journal of heart failure",
+   "journal_abbrev": "Eur J Heart Fail",
+   "ta": "Eur J Heart Fail",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "AIMS",
+     "text": "Whether the extent of cardiovascular-kidney-liver-metabolic (CKLM) overlap modifies the benefits of finerenone in heart failure (HF) and mildly reduced or preserved ejection fraction (HFmrEF/HFpEF) has not been rigorously evaluated.To evaluate clinical outcomes and treatment effects of finerenone according to the number of concomitant CKLM domains and conditions in HFmrEF/HFpEF."
+    },
+    {
+     "label": "METHODS",
+     "text": "In this prespecified analysis of FINEARTS-HF, we evaluated the following CKLM domains: cardiovascular (atherosclerotic cardiovascular disease, atrial fibrillation, or hypertension), kidney (chronic kidney disease), liver (metabolic dysfunction-associated steatotic liver disease or high liver fibrosis risk), and metabolic (excess adiposity or type 2 diabetes). CKLM conditions included the individual components of the domains. Clinical outcomes and effects of finerenone were examined according to the number of overlapping CKLM domains and conditions."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Overall, >99.9% of FINEARTS-HF participants had ≥1 CKLM domain; 1,430 (28.3%) had 0-2, 2,741 (45.7%) had 3, and 1,830 (30.5%) had 4 CKLM domains. Compared with participants with 0-2 CKLM domains, those with 3 (adjusted rate ratio [aRR], 1.78; 95% CI, 1.48-2.14) and 4 (aRR, 2.34; 95% CI, 1.93-2.82) experienced an incrementally higher rate of cardiovascular death and total HF events (Ptrend<0.001). Benefits of finerenone on cardiovascular death and total HF events appeared consistent irrespective of the number of CKLM domains (Pinteraction=0.30) and CKLM conditions (Pinteraction=0.55) at baseline. Estimated absolute benefits of finerenone were greater with higher CKLM overlap."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "CKLM domains nearly universally coexisted with HFmrEF/HFpEF in FINEARTS-HF. Relative benefits of finerenone appeared consistent, regardless of the number of overlapping CKLM domains or conditions."
+    }
+   ],
+   "conclusion": "CKLM domains nearly universally coexisted with HFmrEF/HFpEF in FINEARTS-HF. Relative benefits of finerenone appeared consistent, regardless of the number of overlapping CKLM domains or conditions.",
+   "doi": "10.1093/ejhf/xuag353",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150552/",
+   "url": "https://doi.org/10.1093/ejhf/xuag353",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43152628",
+   "title": "Weaning-induced pulmonary edema: A narrative review",
+   "authors": [
+    "Liu J",
+    "Shi R",
+    "Ullah I",
+    "Lai C",
+    "Pham T",
+    "Teboul JL",
+    "Monnet X"
+   ],
+   "journal": "American journal of respiratory and critical care medicine",
+   "journal_abbrev": "Am J Respir Crit Care Med",
+   "ta": "Am J Respir Crit Care Med",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay. Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures. This review summarizes current knowledge on its incidence, risk factors, mechanisms, diagnosis, and management. WIPE arises from complex cardiopulmonary interactions. Two main triggers-negative intrathoracic pressure and adrenergic stress-affect left ventricular preload, afterload, and contractility. These changes increase left ventricular end-diastolic pressure, leading to pulmonary edema and failure of the spontaneous breathing trial (SBT). The main independent risk factors are chronic obstructive pulmonary disease and pre-existing heart disease. Additional contributors include diastolic dysfunction, fluid overload, and lack of preload responsiveness. Diagnosis has traditionally relied on pulmonary artery catheterization during SBT. However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound. Management primarily focuses on fluid removal to achieve negative fluid balance and restore preload responsiveness. Other treatments are based on limited evidence. Nitrates and antihypertensive agents may be useful, while inotropic therapy is generally reserved for severe left ventricular systolic dysfunction. Further studies are needed to determine whether these strategies improve patient-centered outcomes, particularly reducing the duration of mechanical ventilation."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1093/ajrccm/aamag614",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152628/",
+   "url": "https://doi.org/10.1093/ajrccm/aamag614",
+   "topics": [
+    "haemo"
+   ],
+   "kind": "Original research",
+   "family": "Respiratory / pulmonary vascular"
+  },
+  {
+   "pmid": "43152841",
+   "title": "From Cardiogenic Shock to Recovery in Fulminant ICI-Associated Myocarditis",
+   "authors": [
+    "Ali M",
+    "Bates C",
+    "Narendran R",
+    "Berrios EI",
+    "Prasad M",
+    "Grewal N",
+    "Loftspring E",
+    "Marks D",
+    "Sanghani R",
+    "Nair G"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Immune checkpoint inhibitor (ICI)-associated myocarditis is rare but can rapidly progress to electrical instability, biventricular failure, and cardiogenic shock."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "A 42-year-old woman with triple-negative breast cancer presented 9 weeks after her last pembrolizumab dose with fever, hypotension, and dizziness. She developed wide-complex tachycardia and cardiogenic shock requiring defibrillation, intubation, and central venoarterial extracorporeal membrane oxygenation. Coronary angiography showed no coronary disease, and right ventricular biopsy demonstrated active myocarditis. She received pulse-dose methylprednisolone, intravenous immunoglobulin, abatacept, and temporary mechanical circulatory support. Left ventricular ejection fraction declined from 45%-50% to 10%-15%, then recovered to 55%-60%. The patient was ambulatory on discharge."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "In unstable patients with suspected ICI-associated myocarditis, diagnostic evaluation, immunosuppression, rhythm management, and circulatory support should proceed in parallel."
+    },
+    {
+     "label": "TAKE-HOME MESSAGES",
+     "text": "ICI-associated myocarditis may cause rapid electrical and hemodynamic collapse. Meaningful recovery after fulminant disease is possible with early multidisciplinary cardio-oncology care."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111801",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152841/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111801",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43152215",
+   "title": "Prognostic Impact of Left Ventricular Assist Device-Related Complications Under the New Heart Transplant Allocation System",
+   "authors": [
+    "Lee T",
+    "Moss N",
+    "Toyoda N",
+    "Egorova N",
+    "Serrao G",
+    "Pahuja M",
+    "Nomoto K",
+    "Anyanwu AC",
+    "Itagaki S"
+   ],
+   "journal": "Circulation. Heart failure",
+   "journal_abbrev": "Circ Heart Fail",
+   "ta": "Circ Heart Fail",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "In 2018, the United Network for Organ Sharing revised the donor heart allocation policy, replacing the single urgency status for left ventricular assist device-related complications with distinct categories. We evaluated transplant access and outcomes across policy-defined HeartMate 3 complication categories."
+    },
+    {
+     "label": "METHODS",
+     "text": "The United Network for Organ Sharing Standard Transplant Analysis and Research files were queried to identify adults with a HeartMate 3 left ventricular assist device and a first qualifying complication (device infection, device malfunction, aortic insufficiency, ventricular arrhythmia, bleeding, hemolysis/pump thrombosis, or right heart failure) while actively listed from 2018 through 2023. Heart transplantation and pretransplant death or delisting for worsening clinical status were evaluated as competing outcomes. The composite adverse outcome additionally included posttransplant death."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Among 759 patients across 7 complication categories, 558 (73.5%) underwent transplantation and 48 (6.3%) died or were delisted for worsening clinical status. At 1 year, transplantation incidence was 72.8% (95% CI, 69.2%-76.1%), pretransplant death-or-delisting incidence was 3.8% (95% CI, 2.5%-5.4%), and the composite adverse outcome rate was 11.9% (95% CI, 9.6%-14.7%). Right heart failure had the highest 1-year composite adverse outcome rate (33.9% [95% CI, 20.3%-52.9%]) and greater adjusted risk than nonright heart failure complications (hazard ratio, 2.37 [95% CI, 1.16-4.85]; P=0.018), although this finding was based on a small subgroup."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "Most patients with qualifying HeartMate 3 complications had high observed transplant access and low pretransplant failure. Right heart failure had the highest observed composite adverse outcome rate despite transplant access similar to that of other complications, a finding that warrants confirmation in larger studies."
+    }
+   ],
+   "conclusion": "Most patients with qualifying HeartMate 3 complications had high observed transplant access and low pretransplant failure. Right heart failure had the highest observed composite adverse outcome rate despite transplant access similar to that of other complications, a finding that warrants confirmation in larger studies.",
+   "doi": "10.1161/CIRCHEARTFAILURE.126.014206",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152215/",
+   "url": "https://doi.org/10.1161/CIRCHEARTFAILURE.126.014206",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Circulation / AHA"
+  },
+  {
+   "pmid": "43152206",
+   "title": "Tryptophan-Enriched Diet Extends Life Span of Transplanted Heart",
+   "authors": [
+    "Qiu Y",
+    "Gong H",
+    "Zheng Z",
+    "Zhang Y",
+    "Wang T",
+    "Hu Y",
+    "Pan D",
+    "Teng P",
+    "Xu Q",
+    "Li W",
+    "Ma L"
+   ],
+   "journal": "Circulation research",
+   "journal_abbrev": "Circ Res",
+   "ta": "Circ Res",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Immune-mediated endothelial cell dysfunction and death are critical events following heart transplantation, in which metabolic alterations, particularly those involving amino acid pathways, such as tryptophan metabolism, have emerged as key regulatory factors. However, the specific effects of dietary tryptophan intake on endothelial barrier protection in cardiac transplantation, as well as the underlying mechanisms, remain unknown."
+    },
+    {
+     "label": "METHODS",
+     "text": "A heterotopic heart transplantation model was established in mice fed a tryptophan-enriched or control diet. Cardiac function and histochemical analysis assessed tryptophan metabolism's impact on allograft survival. The 16S rRNA sequencing and targeted metabolomics characterized gut microbiota and serum metabolite alterations. Endothelial-specific AhR (aryl hydrocarbon receptor) knockout mice defined AhR's role in graft protection. Single-nucleus RNA sequencing, immunoprecipitation, and various molecular techniques investigated the endothelial protective mechanisms of AhR in cardiac allografts."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Mice fed a tryptophan diet exhibited prolonged graft contractility after heart transplantation, along with preserved microvascular endothelial structure and reduced immune cell infiltration. Tryptophan intake reshaped the gut microbiota, notably enriching Ruminococcus gnavus (R. gnavus). Oral supplementation with R. gnavus extended graft survival, an effect accompanied by elevated serum levels of 5-hydroxyindole-3-acetic acid, which activated endothelial AhR signaling to maintain vascular integrity. Mechanistically, activation of AhR leads to its binding to the LAMP3 (lysosomal-associated membrane protein 3) promoter region, thereby suppressing LAMP3 transcriptional expression. Additionally, activated AhR interacts with LAMP3 protein and exerts E3 ubiquitin ligase activity to promote degradation of LAMP3, thereby inhibiting lysosome-associated endothelial pyroptosis through the LAMP3-LAMP1-caspase‑1-GSDMD (gasdermin D) signaling axis."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "These findings demonstrate that a tryptophan diet prolongs cardiac allograft survival by reshaping the gut microbiota and enhancing 5-hydroxyindole-3-acetic acid production, which activates endothelial AhR signaling to preserve vascular integrity. This highlights a potential therapeutic strategy to improve graft outcomes."
+    }
+   ],
+   "conclusion": "These findings demonstrate that a tryptophan diet prolongs cardiac allograft survival by reshaping the gut microbiota and enhancing 5-hydroxyindole-3-acetic acid production, which activates endothelial AhR signaling to preserve vascular integrity. This highlights a potential therapeutic strategy to improve graft outcomes.",
+   "doi": "10.1161/CIRCRESAHA.126.328653",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152206/",
+   "url": "https://doi.org/10.1161/CIRCRESAHA.126.328653",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Circulation / AHA"
+  },
+  {
+   "pmid": "43150823",
+   "title": "Prasugrel Versus Ticagrelor in Patients Discharged Alive After Acute Myocardial Infarction Complicated by Cardiogenic Shock",
+   "authors": [
+    "Choi KH",
+    "Gim DH",
+    "Han Y",
+    "Park TK",
+    "Lee JM",
+    "Song YB",
+    "Hahn JY",
+    "Choi SH",
+    "Gwon HC",
+    "Cho J",
+    "Kang D",
+    "Yang JH"
+   ],
+   "journal": "European heart journal. Cardiovascular pharmacotherapy",
+   "journal_abbrev": "Eur Heart J Cardiovasc Pharmacother",
+   "ta": "Eur Heart J Cardiovasc Pharmacother",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "AIMS",
+     "text": "Evidence comparing prasugrel with ticagrelor in acute myocardial infarction complicated by cardiogenic shock (AMI-CS) is limited. We aimed to compare 1-year ischemic and bleeding outcomes with prasugrel versus ticagrelor in patients discharged alive after AMI-CS."
+    },
+    {
+     "label": "METHODS AND RESULTS",
+     "text": "From the nationwide Korean National Health Insurance Service database, patients aged 75 years or younger with AMI-CS discharged alive on aspirin plus prasugrel or ticagrelor after percutaneous coronary intervention between January 2012 and March 2023 were identified. Prior stroke, gastrointestinal bleeding, and oral anticoagulant use were key exclusion criteria. Propensity score matching was performed at a 1:2 ratio. The primary outcomes were major adverse cardiac and cerebrovascular events (MACCE; all-cause death, spontaneous myocardial infarction, or stroke) and major bleeding requiring transfusion at 1 year. Among 5699 eligible patients, 826 received prasugrel and 4873 received ticagrelor, leaving 826 and 1650 after matching (all standardized mean differences<0.2). MACCE occurred in 33 patients (4.0%) in the prasugrel group versus 102 patients (6.2%) in the ticagrelor group [HR:0.64(95%CI:0.43-0.95)], driven mainly by lower all-cause mortality (2.0% vs. 3.6%) [HR:0.54(95%CI:0.31-0.94)]. Myocardial infarction, stroke, repeat revascularization and heart failure rehospitalization did not differ. Major bleeding requiring transfusion occurred in 0.9% of patients in the prasugrel group vs. 1.1% in the ticagrelor group [HR:0.82(95%CI:0.34-1.98)]. Results were consistent in the full unmatched cohort."
+    },
+    {
+     "label": "CONCLUSION",
+     "text": "In patients aged 75 years or younger who were discharged alive after AMI-CS, prasugrel at discharge was associated with a lower 1-year risk of MACCE and death than ticagrelor, without more major bleeding."
+    }
+   ],
+   "conclusion": "In patients aged 75 years or younger who were discharged alive after AMI-CS, prasugrel at discharge was associated with a lower 1-year risk of MACCE and death than ticagrelor, without more major bleeding.",
+   "doi": "10.1093/ehjcvp/pvag110",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150823/",
+   "url": "https://doi.org/10.1093/ehjcvp/pvag110",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43157009",
+   "title": "Characterizing Roles and Perspectives of Caregivers in Pulmonary Hypertension",
+   "authors": [
+    "Del Valle KT",
+    "Kohli A",
+    "Mendez-Bisgaard LN",
+    "Cajigas H",
+    "DuBrock HM"
+   ],
+   "journal": "Pulmonary circulation",
+   "journal_abbrev": "Pulm Circ",
+   "ta": "Pulm Circ",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Patients with pulmonary hypertension (PH) often require significant assistance from caregivers. However, little is known about optimal strategies for engaging and empowering caregivers in PH. We sought to improve understanding of PH patients' and caregivers' perspectives on the role of caregiving and identify ways to better support them. We performed a cross-sectional survey of PH patients and/or their adult caregivers participating in the Pulmonary Hypertension Association conference or followed in our PH clinic. Adult (age ≥ 18 years) individuals self-identifying as patients diagnosed with PH or caregivers of a person with PH were included. Questions focused on caregiving roles and perspectives. Patients completed EmPHasis-10 quality of life questionnaire, and caregivers completed Caregiver Strain Index (CSI) assessment (score ≥ 7 consistent with high stress). Survey data were collected electronically in REDCap. Thirty-eight patients and 40 caregivers completed the survey (31 paired). Mean patient age was 60 ± 15.3 years, and 63.2% were female. Most (73.7%) had Group 1 pulmonary arterial hypertension, and mean EmPHasis-10 was 24/50. Patients frequently (89.5%) rated caregivers as \"very important.\" Caregivers were most often spouses/partners (62.5%) and commonly reported providing emotional support (95%) and assistance with household tasks (80%). Caregiver-desired supports included education (52.5%) and emotional/psychological support (42.5%). About one-third of caregivers (30%) scored ≥ 7 on the CSI. Patient EmPHasis-10 score was moderately correlated with CSI score (r = 0.43; p 0.017). All caregivers found caregiving fulfilling (\"always\": 82.5%; \"sometimes\": 17.5%). Caregivers play an integral and multifaceted role in the lives of patients with PH and would appreciate additional education, resources, and support."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1002/pul2.70474",
+   "pmc": "PMC13845489",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157009/",
+   "url": "https://doi.org/10.1002/pul2.70474",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "Respiratory / pulmonary vascular"
+  },
+  {
+   "pmid": "43151814",
+   "title": "Pulmonary hypertension associated with chronic lung disease in Spain: results from the REHAR Registry",
+   "authors": [
+    "Piccari L",
+    "López-Meseguer M",
+    "Cantero Acedo Á",
+    "Blanco I",
+    "Barberà JA",
+    "Pérez-González VL",
+    "Cruz-Utrilla A",
+    "Pérez Peñate G",
+    "Vizoso A",
+    "Martínez Meñaca A",
+    "Herranz Blasco A",
+    "López Reyes R",
+    "Domingo Morera JA",
+    "Chasco Eguilaz L",
+    "Santos Pérez S",
+    "Del Pozo R",
+    "Sabater Abad C",
+    "García-Ortega A",
+    "Sala-Llinas E",
+    "Aurtenetxe Pérez Á",
+    "Pomares X",
+    "Tenes A",
+    "Hernández-Rubio JC",
+    "Jara-Palomares L",
+    "Rodríguez-Chiaradía DA"
+   ],
+   "journal": "ERJ open research",
+   "journal_abbrev": "ERJ Open Res",
+   "ta": "ERJ Open Res",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Pulmonary hypertension (PH) is frequent and impactful in respiratory disease, but its characteristics in the Spanish population are unknown. We aimed to describe the clinical features and outcomes of patients with PH associated with COPD, interstitial lung disease (ILD) and combined pulmonary fibrosis and emphysema (CPFE)."
+    },
+    {
+     "label": "METHODS",
+     "text": "We analysed patients enrolled in the Spanish Registry of PH Associated with Respiratory Disease (REHAR) from January 2002 to December 2024. Baseline characteristics, haemodynamics, and outcomes were compared across groups and according to severity using the 6th World Symposium on PH (6WSPH) and the 2022 European Society of Cardiology/European Respiratory Society (ESC/ERS) 2022 guidelines."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Among 434 patients, 216 had COPD, 173 had ILD and 45 had CPFE. Severe PH was associated with worse hypoxaemia in all groups. Survival was poorer in ILD and CPFE compared with COPD (p=0.017). In COPD and CPFE, survival was worse in severe PH versus nonsevere PH, using both the 6WSPH (p=0.048 and p=0.021) and the ESC/ERS criteria (p=0.005 and p=0.027). In ILD, neither classification predicted survival (p=0.086 and p=0.270) and no pulmonary vascular resistance threshold discriminated outcomes. Comparing classifications, 31% of patients changed severity category, with reclassified patients showing distinct clinical profiles."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "This study highlights important clinical differences among Spanish patients with COPD, ILD and CPFE. Haemodynamic compromise had a variable impact on survival across diseases, underscoring the heterogeneity of group 3 PH and the need for disease-specific approaches."
+    }
+   ],
+   "conclusion": "This study highlights important clinical differences among Spanish patients with COPD, ILD and CPFE. Haemodynamic compromise had a variable impact on survival across diseases, underscoring the heterogeneity of group 3 PH and the need for disease-specific approaches.",
+   "doi": "10.1183/23120541.01808-2025",
+   "pmc": "PMC13842709",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151814/",
+   "url": "https://doi.org/10.1183/23120541.01808-2025",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "ERS"
+  },
+  {
+   "pmid": "43148898",
+   "title": "Functional Warm Ischemic Time and Outcomes in Direct Procurement Donation After Cardiac Death Heart Transplantation",
+   "authors": [
+    "Shou BL",
+    "Ruaengsri C",
+    "Kasinpila P",
+    "Shudo Y",
+    "Hiesinger W"
+   ],
+   "journal": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+   "journal_abbrev": "J Heart Lung Transplant",
+   "ta": "J Heart Lung Transplant",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "OBJECTIVE",
+     "text": "We sought to evaluate whether longer functional warm ischemic time (fWIT) is associated with inferior post-transplant survival or early morbidity in adult donation after cardiac death (DCD) heart transplant recipients with grafts procured via direct procurement and perfusion (DPP)."
+    },
+    {
+     "label": "METHODS",
+     "text": "We compared fWIT (≤30 vs. >30 minutes) amongst adult DCD heart transplant recipients in the United Network for Organ Sharing database (1/1/2019-3/31/2026) with grafts procured via DPP. fWIT was defined as the interval from agonal phase start (systolic blood pressure <80 mmHg or systemic oxygen saturation <80%) to aortic cross-clamp time. The primary outcome was post-transplant survival at 30 days, 1 year, and 3 years. Primary adjusted comparison used 1:3 variable-ratio propensity score matching (PSM). Survival was estimated using matching-weighted Kaplan-Meier and matched-set Cox tests."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Of 1,699 DCD-DPP recipients with complete fWIT data, 409 (24.1%) had fWIT >30 minutes. Matched survival analysis included 388 recipients with fWIT >30 minutes and 963 controls (n=1,351). Matched 30-day, 1-year, and 3-year post-transplant survival were 96.4% vs 96.3% (p=0.909), 90.8% vs 91.6% (p=0.645), and 82.9% vs 87.2% (p=0.596) for fWIT ≤30 vs >30 minutes, respectively. Secondary outcomes including primary graft dysfunction, post-operative extracorporeal membrane oxygenation support, new post-operative dialysis requirement, stroke, and hospital length of stay were similar between groups."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "In national registry data, fWIT >30 minutes was not associated with worse post-transplant survival or early morbidity among DCD heart recipients undergoing DPP. These findings suggest that rigid fWIT thresholds may be overly restrictive when DPP is employed."
+    }
+   ],
+   "conclusion": "In national registry data, fWIT >30 minutes was not associated with worse post-transplant survival or early morbidity among DCD heart recipients undergoing DPP. These findings suggest that rigid fWIT thresholds may be overly restrictive when DPP is employed.",
+   "doi": "10.1016/j.healun.2026.11.023",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148898/",
+   "url": "https://doi.org/10.1016/j.healun.2026.11.023",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43148897",
+   "title": "Remote Patient Monitoring and Its Association with Survival and Physiologic Outcomes in Patients Supported by Contemporary Left Ventricular Assist Devices",
+   "authors": [
+    "Schlöghofer T",
+    "Schroeder SE",
+    "Miller J",
+    "Snider J",
+    "Coyle L"
+   ],
+   "journal": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+   "journal_abbrev": "J Heart Lung Transplant",
+   "ta": "J Heart Lung Transplant",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Remote patient monitoring (RPM) enables continuous surveillance, early detection of complications, and reinforcement of adherence in patients with left ventricular assist devices (LVADs). This study evaluated the associations between RPM adherence and survival, INR/mean arterial blood pressure (MAP) control, and mortality risk; characterized longitudinal step count and weight trajectories by survival status; and examined adherence stability and predictors of engagement."
+    },
+    {
+     "label": "METHODS",
+     "text": "This retrospective analysis included 1,242 HeartMate 3 (HM3) LVAD patients enrolled in the ActiCare Health RPM registry across 70 U.S. centers (2015-2024). Patients were categorized by monthly reporting adherence (low <10, average ≥10 to <20, high ≥20 distinct reporting days per month). Outcomes included one- and two-year post 3-month landmark survival, daily step counts, longitudinal weight change, and time in therapeutic range (TTR) for INR and MAP. Cox proportional hazards, logistic regression, and mixed-effects models assessed relationships between adherence, physiologic trajectories, and survival. Sub-analyses examined predictors of adherence, including demographic, geographic, and socioeconomic status."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Median age was 62 years (IQR 52-69) and 22% were female. High reporters exhibited significantly higher two-year post-landmark survival than average and low reporters (87.3% vs. 85.5% vs. 79.1%, p<0.001) and attained greater TTR for INR (71% vs. 63%, p<0.001) and MAP (81% vs. 78%, p<0.001) than low reporters. Step counts diverged by 6 months and remained significantly higher in 2-year survivors through 24 months (median 2,500 vs. 1,967; p<0.001). Deceased patients exhibited significant longitudinal weight changes (p<0.001). Among patients with at least three monthly observations, reporting slopes were stable in 71.3%, declining in 18.0%, and improving in 10.7% over available follow-up; earlier RPM initiation predicted stronger adherence, while greater socioeconomic disadvantage modestly predicted lower engagement."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "In a large multicenter HM3 cohort, higher RPM adherence was associated with improved survival, enhanced INR and MAP control, and increased physical activity. Declining engagement and socioeconomic disadvantage identify populations that may benefit from targeted support."
+    },
+    {
+     "label": "CONDENSED ABSTRACT",
+     "text": "Remote patient monitoring (RPM) may improve outcomes in patients with left ventricular assist devices (LVADs), yet its relationship with adherence and survival has not been established. In this retrospective analysis of 1,242 HeartMate 3 patients enrolled in a multicenter U.S. RPM registry (2015-2024), higher reporting adherence was associated with improved two-year post-landmark survival, greater therapeutic control of INR and mean arterial pressure, and increased levels of physical activity. Survivors demonstrated sustained step counts, while non-survivors showed early declines and significant weight changes. Adherence to RPM remained stable in most patients; declining engagement and socioeconomic disadvantage identify populations that may benefit from targeted support."
+    }
+   ],
+   "conclusion": "In a large multicenter HM3 cohort, higher RPM adherence was associated with improved survival, enhanced INR and MAP control, and increased physical activity. Declining engagement and socioeconomic disadvantage identify populations that may benefit from targeted support.",
+   "doi": "10.1016/j.healun.2026.11.025",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148897/",
+   "url": "https://doi.org/10.1016/j.healun.2026.11.025",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43147131",
+   "title": "TRAPEZE: Transcatheter Pullback of an Embolized Balloon-Expandable Valve With a Self-Expanding Valve During TAV-in-TAV",
+   "authors": [
+    "Wong A",
+    "El Hangouche N",
+    "Muuse J",
+    "Iyengar A",
+    "Guddeti R",
+    "Seshiah P"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Transcatheter aortic valve (TAV) embolization is a rare but feared complication during any transcatheter aortic valve replacement procedure."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "A 71-year-old man with acute severe aortic regurgitation caused by degeneration of a prior 34-mm Evolut R valve (Medtronic) was admitted for cardiogenic shock. He was deemed at too high a risk for open repair and underwent a TAV-in-TAV with an S3 Ultra valve complicated by ventricular embolization, successfully retrieved with the novel TRAPEZE (TRAnscatheter Pullback of Embolized Sapien With Evolut) maneuver. Implantation of 2 additional S3 Ultra valves was required to eliminate paravalvular leak."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "TAV embolization into the left ventricle typically requires surgery for retrieval, but transcatheter options for bailout can be considered in select cases."
+    },
+    {
+     "label": "TAKE-HOME MESSAGES",
+     "text": "Redo transcatheter aortic valve replacement in deeply implanted Evolut frames can be challenging because of the large size difference between the inflow and the waist. Deployment at node 5 or below has a high risk of embolization."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111665",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147131/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111665",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43142697",
+   "title": "Cost-effectiveness of tricuspid edge-to-edge repair in right-sided heart failure: a multinational analysis of TRIC-I-HF",
+   "authors": [
+    "Kleeberger JA"
+   ],
+   "journal": "ESC heart failure",
+   "journal_abbrev": "ESC Heart Fail",
+   "ta": "ESC Heart Fail",
+   "date": "2026-12-05",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "AIMS",
+     "text": "To assess the cost-effectiveness of early transcatheter tricuspid edge-to-edge repair versus initial medical therapy with later repair permitted, in severe tricuspid regurgitation with right-sided heart failure, in four European countries."
+    },
+    {
+     "label": "METHODS",
+     "text": "A 20-year Markov model was calibrated to the randomized TRIC-I-HF trial (mean age 80.3 ± 6.4 years), using its hazard ratios for death and heart failure hospitalization. Later repair in 43.7% of control patients was costed. Costs and background mortality were specific to Germany, Switzerland, Austria and Spain. Observed and projected benefits were separated. Uncertainty was explored in scenario, threshold, probabilistic and value-of-information analyses."
+    },
+    {
+     "label": "RESULTS",
+     "text": "In Germany, early repair added 1.27 quality-adjusted life-years at an incremental cost of €13,256 (€10,421 per quality-adjusted life-year; probability of cost-effectiveness at an illustrative €30,000 threshold 94%). Within the trial period, the ratio was €62,286; 82% of the gain was projected beyond it. Without a survival benefit after three years, the ratio was €18,586; excluding the costs of later repair, €21,057. Ratios were CHF 12,293 in Switzerland, €8,446 in Austria and €9,712 in Spain. Ratios stayed below €30,000 if the mortality hazard ratio was 0.89 or lower (trial 0.62, 95% confidence interval 0.40-0.96)."
+    },
+    {
+     "label": "CONCLUSION",
+     "text": "In elderly patients resembling the TRIC-I-HF population, early edge-to-edge repair may be cost-effective compared with initial medical therapy and later repair in all four countries. Most of the benefit is projected beyond the trial; the estimate depends strongly on the duration of the survival benefit and on inclusion of later repair costs. Longer mortality follow-up is needed."
+    }
+   ],
+   "conclusion": "In elderly patients resembling the TRIC-I-HF population, early edge-to-edge repair may be cost-effective compared with initial medical therapy and later repair in all four countries. Most of the benefit is projected beyond the trial; the estimate depends strongly on the duration of the survival benefit and on inclusion of later repair costs. Longer mortality follow-up is needed.",
+   "doi": "10.1093/eschf/xvag304",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142697/",
+   "url": "https://doi.org/10.1093/eschf/xvag304",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43136002",
+   "title": "Incretin Therapy in Obesity-Related Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Meta-Analysis",
+   "authors": [
+    "Jundi I",
+    "Gaines H",
+    "Patsias I"
+   ],
+   "journal": "ESC heart failure",
+   "journal_abbrev": "ESC Heart Fail",
+   "ta": "ESC Heart Fail",
+   "date": "2026-12-04",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Incretin-based therapies improve symptoms in obesity-related heart failure with mildly reduced or preserved ejection fraction (HFmrEF/HFpEF). Whether benefit on hard clinical events extends across incretin molecular classes has not been synthesized."
+    },
+    {
+     "label": "METHODS",
+     "text": "PRISMA 2020-compliant systematic review and meta-analysis of randomized placebo-controlled trials of GLP-1 and dual GIP/GLP-1 receptor agonists in obesity-related HFmrEF/HFpEF. The primary composite of cardiovascular death or worsening heart failure events was pooled by inverse-variance fixed-effect synthesis in datasets meeting a prespecified event-density threshold. Functional outcomes were pooled across three dedicated trials. Certainty was rated with GRADE."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Two datasets met the hard-endpoint criteria (SUMMIT and the prespecified SELECT heart failure subgroup; K=2, n=3,004), pooled hazard ratio 0.69 (95% CI 0.53-0.91; p=0.008). With Hartung-Knapp random-effects adjustment the interval widened to 0.21-2.29 (p=0.16); heterogeneity cannot be estimated at K=2. The signal reflects worsening heart failure, not mortality. Across three dedicated trials (n=1,876), pooled estimates were +7.4 points (95% CI 5.5-9.3) for KCCQ-CSS, +17.6 m (95% CI 11.9-23.3) for 6-minute walking distance, and 0.64 (95% CI 0.58-0.71) for the hsCRP ratio. Body weight was not pooled (I²=95%) but reported by trial. GRADE certainty was low for the composite, moderate for functional outcomes."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "In obesity-related HFmrEF/HFpEF, incretin-based therapy is associated with fewer cardiovascular death or worsening heart failure events, driven by morbidity reduction. With a two-dataset pool and low certainty, this evidence is suggestive, not definitive. Published subgroup analyses are insufficient to establish or exclude effect modification by diabetes status or sex. Mortality-powered and head-to-head trials are required."
+    }
+   ],
+   "conclusion": "In obesity-related HFmrEF/HFpEF, incretin-based therapy is associated with fewer cardiovascular death or worsening heart failure events, driven by morbidity reduction. With a two-dataset pool and low certainty, this evidence is suggestive, not definitive. Published subgroup analyses are insufficient to establish or exclude effect modification by diabetes status or sex. Mortality-powered and head-to-head trials are required.",
+   "doi": "10.1093/eschf/xvag291",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43136002/",
+   "url": "https://doi.org/10.1093/eschf/xvag291",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43139243",
+   "title": "Right Ventricular Strain and Outcomes in Severe Tricuspid Regurgitation: Sex Matters",
+   "authors": [
+    "Seo H",
+    "Gwak SY",
+    "Lee S",
+    "Ko KY",
+    "Seo J",
+    "Cho I",
+    "Na JO",
+    "Hong GR",
+    "Ha JW",
+    "Shim CY"
+   ],
+   "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+   "journal_abbrev": "J Am Soc Echocardiogr",
+   "ta": "J Am Soc Echocardiogr",
+   "date": "2026-12-04",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Right ventricular (RV) dysfunction is a key determinant of right heart failure progression and adverse outcomes in severe tricuspid regurgitation (TR). Although women generally exhibit more preserved RV function than men, whether the association of RV dysfunction with outcomes differs by sex remains uncertain. We investigated sex differences in RV free-wall strain (RVFWS), the ratio of RVFWS to pulmonary artery systolic pressure (RVFWS/PASP), and their association with adverse clinical outcomes."
+    },
+    {
+     "label": "METHODS",
+     "text": "We studied 1,681 patients with severe TR (66.3 ± 14.3 years; 59.8% women) who underwent comprehensive echocardiography, including RVFWS and RVFWS/PASP. The primary outcome was all-cause mortality or heart failure hospitalization. Sex-specific associations with the primary outcome were assessed using multivariable Cox regression and time-dependent discrimination analyses."
+    },
+    {
+     "label": "RESULTS",
+     "text": "During a median follow-up of 3.7 years, 449 patients (26.7%) experienced the primary outcome. Women had slightly higher RVFWS (19.2 ± 4.9% vs. 18.3 ± 4.6%) and RVFWS/PASP (0.42 ± 0.19 vs. 0.39 ± 0.18; both P < .01) than men. After adjustment, lower RVFWS and RVFWS/PASP were associated with a greater risk of death or heart failure hospitalization in women. Sex significantly modified the associations of RVFWS (P for interaction = .019) and RVFWS/PASP (P = .013) with the primary outcome. Discrimination of both indices for the primary outcome was higher in women."
+    },
+    {
+     "label": "CONCLUSION",
+     "text": "In severe TR, RVFWS and RVFWS/PASP were slightly higher in women than in men, but lower values were more strongly associated with adverse outcomes in women. These findings suggest sex-specific differences in the clinical impact of RV dysfunction and may support sex-specific risk stratification using RV strain and RVFWS/PASP."
+    }
+   ],
+   "conclusion": "In severe TR, RVFWS and RVFWS/PASP were slightly higher in women than in men, but lower values were more strongly associated with adverse outcomes in women. These findings suggest sex-specific differences in the clinical impact of RV dysfunction and may support sex-specific risk stratification using RV strain and RVFWS/PASP.",
+   "doi": "10.1016/j.echo.2026.11.019",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43139243/",
+   "url": "https://doi.org/10.1016/j.echo.2026.11.019",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Original research",
+   "family": "Other cardiology & physiology"
+  },
+  {
+   "pmid": "43138822",
+   "title": "Molecular Mechanisms of Diastolic Heart Failure: A Study of Myosin Phosphatase Regulatory Subunit Deficiency",
+   "authors": [
+    "Aboonabi A",
+    "Lizama KS",
+    "Edassery S",
+    "Ahn SJ",
+    "Keefe JA",
+    "Zhao S",
+    "Patel TA",
+    "Gonzalez-Gonzalez FJ",
+    "Bozkurt B",
+    "Miller L",
+    "Levitan I",
+    "Kirk JA",
+    "Wehrens XHT",
+    "McCauley MD"
+   ],
+   "journal": "JACC. Basic to translational science",
+   "journal_abbrev": "JACC Basic Transl Sci",
+   "ta": "JACC Basic Transl Sci",
+   "date": "2026-12-03",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Diastolic heart failure (DHF) is the most prevalent type of heart failure for which diagnosis is difficult and treatments are few. We have created a whole-body knockout mouse model for the gene Ppp1r12c (12C-KO), which regulates myosin light chain phosphorylation and myocardial relaxation. 12C-KO male mice develop early-onset hypertension and diastolic dysfunction associated with myosin light chain hyperphosphorylation. A multiomics analysis shows sarcomere remodeling and disruption of mitochondrial function, which is common in DHF. Our genetic model of DHF implicates Ppp1r12c as a key regulator of hypertension and diastolic dysfunction in DHF."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jacbts.2026.101774",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43138822/",
+   "url": "https://doi.org/10.1016/j.jacbts.2026.101774",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43137528",
+   "title": "Subclavian Pigtail-Assisted Relocation to the Commissure of Trans-Tricuspid Lead Before Transcatheter Tricuspid Valve Replacement: SPARC",
+   "authors": [
+    "Elsharabassy M",
+    "Samy M",
+    "Amirie S",
+    "Tahat S",
+    "Babady M",
+    "Mosbah MN",
+    "Saraci B",
+    "Eissmann M",
+    "Schmitz T"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-03",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Transtricuspid cardiac pacemaker leads complicate transcatheter tricuspid valve replacement (TTVR), with potential for mechanical interaction and lead injury. Adequate lead slack is important before EVOQUE (Edwards Lifesciences) implantation, yet lead-preserving strategies remain poorly described."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "An 80-year-old woman with prior mitral transcatheter edge-to-edge repair and cardiac resynchronization therapy pacemaker presented with severe symptomatic tricuspid regurgitation and underwent TTVR with EVOQUE. Inadequate right ventricular lead slack was identified. Femoral manipulation relocated the lead posteroseptally without restoring slack. A right-subclavian approach with an angled pigtail catheter repositioned the lead superiorly toward the anteroseptal commissure, restoring slack. A 48-mm EVOQUE valve reduced tricuspid regurgitation from grade V to trace without paravalvular leak or pacemaker dysfunction."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "A lead-preserving, superior/subclavian pigtail-assisted relocation toward the anteroseptal commissure may restore slack and reduce mechanical lead tension with TTVR."
+    },
+    {
+     "label": "TAKE-HOME MESSAGE",
+     "text": "Subclavian pigtail-assisted lead relocation may restore slack before TTVR while preserving pacing function."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111632",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137528/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111632",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43137529",
+   "title": "Severe Pectus Excavatum Dictating a Staged Hybrid Strategy: Transcatheter Ductal Closure Before Aortic Valve Replacement",
+   "authors": [
+    "Takashima T",
+    "Sakurai H",
+    "Nabeshima J",
+    "Kawabata T",
+    "Fujiwara T",
+    "Tomita H",
+    "Fujii T",
+    "Nagaoka E",
+    "Fujita T",
+    "Tadokoro N"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-03",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "CLINICAL CONDITION",
+     "text": "Severe pectus excavatum (Haller index 6.8) displaces the heart posteriorly and leftward, restricting access to the aortic root and aortopulmonary window. A 24-year-old man with this deformity had a bicuspid aortic valve with severe aortic regurgitation and moderate stenosis, a 2.5-mm patent ductus arteriosus, an atrial septal defect, and a left ventricular ejection fraction of 15%."
+    },
+    {
+     "label": "KEY QUESTIONS",
+     "text": "How does severe pectus excavatum alter exposure and operative planning? When does chest wall anatomy, rather than shunt magnitude, justify staged hybrid repair?"
+    },
+    {
+     "label": "OUTCOME",
+     "text": "Because safe ductal control through a median sternotomy was unfeasible, the patent ductus arteriosus was closed transcatheter 3 weeks before aortic valve replacement with atrial septal defect and left atrial appendage closure. Mechanical circulatory support was avoided; at 3 months, left ventricular ejection fraction was 39% and NYHA functional class I."
+    },
+    {
+     "label": "TAKE-HOME MESSAGE",
+     "text": "Where preoperative imaging predicts such constrained exposure, a staged hybrid strategy warrants consideration."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111764",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137529/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111764",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43137525",
+   "title": "Beating-Heart Transplantation With Concomitant Zone 2 Arch Replacement",
+   "authors": [
+    "Mensah-Mamfo M",
+    "Prabhu NK",
+    "Keita MP",
+    "Williams AR",
+    "Schroder JN",
+    "Patel CB",
+    "Maziarz EK",
+    "DeVore AD",
+    "Keenan JE"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-03",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Heart transplantation with concomitant aortic surgery is rare, especially in the setting of redo cardiac surgery."
+    },
+    {
+     "label": "CASE SUMMARY",
+     "text": "A 51-year-old male patient with a history of type A aortic dissection repaired in 2018 with aortic root replacement, mechanical aortic valve replacement, and single-vessel coronary artery bypass graft with a vein graft to the right coronary artery, who presented with declining cardiac function in the setting of recent Bartonella infection and chronic residual aortic dissection, successfully underwent beating-heart transplantation and concomitant aortic arch replacement."
+    },
+    {
+     "label": "DISCUSSION",
+     "text": "This case presents a unique clinical challenge and a complex decision-making process involving the management of a patient with advanced heart failure, suspected Bartonella infection, extensive surgical history, and chronic aortic dissection."
+    },
+    {
+     "label": "TAKE-HOME MESSAGE",
+     "text": "Heart transplantation with total arch reconstruction in the setting of prior type A repair is feasible in appropriately selected patients."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111795",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137525/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111795",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Case report",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43142343",
+   "title": "Diagnostic Value of End-Systolic Right Atrial Volume-to-Strain Ratio in Atrial vs Ventricular Secondary Tricuspid Regurgitation",
+   "authors": [
+    "Zhang X",
+    "Liang Y",
+    "Tan B",
+    "Qu Y",
+    "Zhang Y",
+    "Li H",
+    "Hou Y",
+    "Yuan L",
+    "Xing C"
+   ],
+   "journal": "JACC. Asia",
+   "journal_abbrev": "JACC Asia",
+   "ta": "JACC Asia",
+   "date": "2026-11-25",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "BACKGROUND",
+     "text": "Secondary tricuspid regurgitation (STR) could be categorized into atrial (A-STR) and ventricular (V-STR) phenotypes with distinct etiologies and outcomes. Current multiparametric echocardiographic criteria for differentiation are complex. A single integrative parameter would be a better solution."
+    },
+    {
+     "label": "OBJECTIVES",
+     "text": "This study aimed to evaluate the end-systolic right atrial volume-to-reservoir strain ratio (ES RAV/RASr) for differentiating A-STR from V-STR."
+    },
+    {
+     "label": "METHODS",
+     "text": "A total of 119 patients with moderate or greater STR were prospectively enrolled (67 A-STR, 52 V-STR) and underwent comprehensive transthoracic echocardiography. Diagnostic performance was assessed using receiver operating characteristic analysis. Logistic regression models were further constructed to confirm parameters associated with A-STR."
+    },
+    {
+     "label": "RESULTS",
+     "text": "Compared to V-STR, patients with A-STR demonstrated larger ES RAV 32.6 (Q1-Q3: 26.1-41.9) mL/m2 vs 23.4 (Q1-Q3: 19.3-30.8 mL/m2; P < 0.001) and lower RASr (23% ± 7% vs 33% ± 6%; P < 0.001). The receiver operating characteristic curve analysis identified the ratio of ES RAV to RASr (ES RAV/RASr) as the strongest discriminator between A-STR and V-STR, with an area under the curve (AUC) of 0.887 (95% CI: 0.831-0.944) at a cutoff value of 1.12. The AUCs of ES RAV, ES RVV, ES RAV/right ventricular volume and RASr were 0.780 (95% CI: 0.698-0.862), 0.530 (95% CI: 0.425-0.635), 0.728 (95% CI: 0.639-0.817) and 0.865 (95% CI: 0.799-0.931), respectively. Multivariable logistic regression analysis further confirmed ES RAV/RASr as an independent predictor for identifying A-STR (OR = 1.34 per 0.1-unit increase; 95% CI: 1.26-1.44; P < 0.001). An optimal multivariable diagnostic model incorporating this ratio achieved excellent discriminatory ability (AUC = 0.953; 95% CI: 0.931-0.976)."
+    },
+    {
+     "label": "CONCLUSIONS",
+     "text": "The ES RAV/RASr ratio stands out as a robust integrative parameter for the differentiation between A-STR and V-STR."
+    }
+   ],
+   "conclusion": "The ES RAV/RASr ratio stands out as a robust integrative parameter for the differentiation between A-STR and V-STR.",
+   "doi": "10.1016/j.jacasi.2026.10.023",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142343/",
+   "url": "https://doi.org/10.1016/j.jacasi.2026.10.023",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43157362",
+   "title": "Physiology-informed digital twin-AI framework guides interpretation of heterogeneous pacing therapy response in HFpEF",
+   "authors": [
+    "Gu F",
+    "Infeld M",
+    "Schenk NA",
+    "Wan H",
+    "Krishnan MJ",
+    "Cyr JA",
+    "Sturgess VE",
+    "Wittrup E",
+    "Ježek F",
+    "Carlson BE",
+    "van Loon T",
+    "Li R",
+    "Hua X",
+    "Tang YD",
+    "Najarian K",
+    "Hummel SL",
+    "Lumens J",
+    "Meyer M",
+    "Beard DA"
+   ],
+   "journal": "European heart journal. Digital health",
+   "journal_abbrev": "Eur Heart J Digit Health",
+   "ta": "Eur Heart J Digit Health",
+   "date": "2026-11-17",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "AIMS",
+     "text": "Heart failure with preserved ejection fraction (HFpEF) exhibits marked heterogeneity in response to pacing. Because diastolic relaxation is energy dependent and impaired myocardial energetics are common in HFpEF, we hypothesized that favourable response to accelerated atrial pacing would be defined not only by haemodynamic unloading but also by preserved or improved cardiac efficiency (Ce)."
+    },
+    {
+     "label": "METHODS AND RESULTS",
+     "text": "Patient-specific digital twins of 146 HFpEF patients were used to train a variational autoencoder that generated a virtual population (n ≈ 25 000), in which simulations quantified pacing-induced changes in left atrial pressure (LAP), systolic blood pressure (SBP), cardiac output (CO), and Ce, defining four response phenotypes. Classifiers predicting these phenotypes from baseline clinical variables were trained in the virtual cohort and applied to myPACE, where treatment × predicted-response interactions with trial outcomes were evaluated in exploratory analyses. Across the virtual population, most patients exhibited reduced LAP (95.6%) and increased CO (93.8%), whereas only 36.1% improved Ce. In myPACE, the predicted SBP-reduction phenotype showed a significant treatment × predicted-response interaction for NT-proBNP (P = 0.015). In the pacing arm, the predicted SBP-reduction and Ce-improving phenotypes were associated with greater quality-of-life improvement, without a significant treatment interaction."
+    },
+    {
+     "label": "CONCLUSION",
+     "text": "A physiology-informed digital twin-artificial intelligence (AI) framework identified a predicted SBP-reduction phenotype associated with differential NT-proBNP response to accelerated pacing in HFpEF. Simulated Ce provides a candidate mechanistic explanation for this signal. When routine clinical data are insufficient to identify digital twins, AI trained on twin simulations offers a potentially generalizable route for bringing mechanistic models to such data."
+    }
+   ],
+   "conclusion": "A physiology-informed digital twin-artificial intelligence (AI) framework identified a predicted SBP-reduction phenotype associated with differential NT-proBNP response to accelerated pacing in HFpEF. Simulated Ce provides a candidate mechanistic explanation for this signal. When routine clinical data are insufficient to identify digital twins, AI trained on twin simulations offers a potentially generalizable route for bringing mechanistic models to such data.",
+   "doi": "10.1093/ehjdh/ztag181",
+   "pmc": "PMC13846890",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157362/",
+   "url": "https://doi.org/10.1093/ehjdh/ztag181",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Original research",
+   "family": "European Heart Journal / ESC"
+  },
+  {
+   "pmid": "43141172",
+   "title": "Successful lymphatic intervention for chylous effusion in restrictive cardiomyopathy with left ventricular assist device: a case report",
+   "authors": [
+    "Kobayashi Y",
+    "Dori Y",
+    "Edelson JB",
+    "Dewitt A",
+    "Maeda K"
+   ],
+   "journal": "JHLT open",
+   "journal_abbrev": "JHLT Open",
+   "ta": "JHLT Open",
+   "date": "2026-10-29",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Managing persistent lymphatic leakage during left ventricular assist device (LVAD) support is challenging because of need for anticoagulation, potential residual venous congestion, and limited surgical access. We report a 10-year-old girl with end-stage restrictive cardiomyopathy who developed persistent chylous pleural and pericardial effusions following Berlin Heart LVAD implantation. We observed extensive abnormal lymphatic networks during surgery. Postoperatively, high-volume chylous effusion persisted despite marked hemodynamic improvement, with mean right atrial pressure having decreased from 19 to 11 mmHg. Lymphangiography showed extensive mediastinal lymphatic networks extending to both lungs, with contrast leakage near the carina. Multiple thoracic duct (TD) branches were embolized. Because of extensive lymphatic leakage, the TD was ultimately embolized. The chylous effusions subsequently resolved, allowing continued LVAD support until successful heart transplantation on post-LVAD day 148. This case illustrates that postoperative lymphatic leakage may persist despite improved hemodynamics during pediatric LVAD support. Targeted lymphatic intervention can provide an alternative to surgical management of refractory chylous effusions and facilitate bridging to heart transplantation."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1016/j.jhlto.2026.100717",
+   "pmc": "PMC13834704",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43141172/",
+   "url": "https://doi.org/10.1016/j.jhlto.2026.100717",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Case report",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43163842",
+   "title": "Pregnancy Outcomes Following Macitentan or Bosentan Exposure Before or During Pregnancy: Review of Cases Reported to the Manufacturer's Global Safety Database",
+   "authors": [
+    "Olsson KM",
+    "Solonets M",
+    "Yu Y",
+    "Neild A",
+    "Valette C",
+    "Hemnes AR"
+   ],
+   "journal": "Pulmonary circulation",
+   "journal_abbrev": "Pulm Circ",
+   "ta": "Pulm Circ",
+   "date": "2026-03-20",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Pregnancy in pulmonary arterial hypertension (PAH) is associated with substantial risks. Endothelin receptor antagonists (ERAs), including macitentan and bosentan, are contraindicated in pregnancy due to teratogenic effects observed in animal studies. Medication guides/patient cards inform patients about the risk of serious birth defects and safe-use conditions for ERAs. In April 2025, pregnancy-related Risk Evaluation and Mitigation Strategies for both treatments were removed in the US. Due to the contraindications in place, published data on ERAs in human pregnancy remain sparse. Here, we summarize cases of exposure to macitentan or bosentan during pregnancy reported to the drug manufacturer. Over the last 10 years, the estimated pregnancy reporting incidence rate among women of reproductive potential was < 1.0% (person-years) for macitentan and < 0.5% (person-years) for bosentan. The results below are based on the number of individuals with data available for each event of interest. Exposure was most frequently reported during the first trimester (n = 96/106 for macitentan and n = 203/229 for bosentan). Where reported, outcomes for pregnancies included elective termination (n = 61/124 for macitentan and n = 94/215 for bosentan), live birth (n = 40/124; n = 78/215), and spontaneous abortion/stillbirth (n = 21/124; n = 38/215). Treatment was discontinued following detection of pregnancy in 117/144 and 141/231 cases, respectively. Of 40 and 78 live births, respectively, 24 and 50 neonates were born prematurely, 21 and 47 were healthy, and two and five had congenital anomalies. There was no consistent pattern of malformations involving the cardiovascular system, head or face as observed in nonclinical studies. These findings represent the current experience with ERA exposure during pregnancy."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1002/pul2.70286",
+   "pmc": "PMC13850228",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163842/",
+   "url": "https://doi.org/10.1002/pul2.70286",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "Respiratory / pulmonary vascular"
+  },
+  {
+   "pmid": "43166454",
+   "title": "Donor Hepatitis C Status and Cardiac Allograft Vasculopathy Among Heart Transplant Recipients in the United States",
+   "authors": [
+    "Carvalho CJ",
+    "Klomhaus A",
+    "Kim JS",
+    "Nsair A",
+    "Hsu JJ",
+    "Shahandeh N",
+    "Parikh RV"
+   ],
+   "journal": "JACC. Advances",
+   "journal_abbrev": "JACC Adv",
+   "ta": "JACC Adv",
+   "date": "2026-12-10",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jacadv.2026.103642",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166454/",
+   "url": "https://doi.org/10.1016/j.jacadv.2026.103642",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43159216",
+   "title": "Outcomes of Patients Requiring Impella 5.5 Use Past 14 Days as a Bridge to Heart Transplant",
+   "authors": [
+    "Lang FM",
+    "Carpenito-Kronenfeld M",
+    "Gupta P",
+    "Drezek K",
+    "Michel E",
+    "D'Alessandro DA",
+    "Coglianese EE"
+   ],
+   "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
+   "journal_abbrev": "ASAIO J",
+   "ta": "ASAIO J",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1097/MAT.0000000000002835",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159216/",
+   "url": "https://doi.org/10.1097/MAT.0000000000002835",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Original research",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43152829",
+   "title": "Delayed Pulmonary Artery Pseudoaneurysm After Balloon Pulmonary Angioplasty",
+   "authors": [
+    "Harada T",
+    "Shimokawahara H",
+    "Kishigami D",
+    "Kuronuma K",
+    "Matsubara H"
+   ],
+   "journal": "JACC. Cardiovascular interventions",
+   "journal_abbrev": "JACC Cardiovasc Interv",
+   "ta": "JACC Cardiovasc Interv",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jcin.2026.09.034",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152829/",
+   "url": "https://doi.org/10.1016/j.jcin.2026.09.034",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Original research",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43151762",
+   "title": "Sotatercept safety and utilisation across real-world pulmonary hypertension phenotypes",
+   "authors": [
+    "Rali P",
+    "Weaver S",
+    "Naranjo-Tovar M",
+    "Gayen S",
+    "Pourshahid O",
+    "D'Silva R",
+    "Truong V",
+    "Illipparambil L",
+    "Pettigrew S",
+    "Chilingarashvili G"
+   ],
+   "journal": "ERJ open research",
+   "journal_abbrev": "ERJ Open Res",
+   "ta": "ERJ Open Res",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Letter"
+   ],
+   "abstract": [
+    {
+     "label": "",
+     "text": "Higher hospitalisation and emergency visit rates in mixed-phenotype patients reflect comorbid disease burden, not drug toxicity; no excess safety signal was observed https://bit.ly/44zaVr9."
+    }
+   ],
+   "conclusion": "",
+   "doi": "10.1183/23120541.00721-2026",
+   "pmc": "PMC13842699",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151762/",
+   "url": "https://doi.org/10.1183/23120541.00721-2026",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Letter",
+   "family": "ERS"
+  },
+  {
+   "pmid": "43166860",
+   "title": "The Time to Take Action: Automated SCAI Staging and the Next Step in Cardiogenic Shock Surveillance",
+   "authors": [
+    "Li S",
+    "Zweck E"
+   ],
+   "journal": "Journal of cardiac failure",
+   "journal_abbrev": "J Card Fail",
+   "ta": "J Card Fail",
+   "date": "2026-12-10",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.cardfail.2026.11.737",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166860/",
+   "url": "https://doi.org/10.1016/j.cardfail.2026.11.737",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Editorial",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43164805",
+   "title": "From Decompression to Desaturation: Restricting the Atrial Septum After Reverse Potts Shunt",
+   "authors": [
+    "Simpkin CT",
+    "Ivy DD",
+    "Frank BS"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111546",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164805/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111546",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Editorial",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43164479",
+   "title": "SCAD and the Saw-Tooth Ventricle: Occam's Razor or Hickam's Dictum?",
+   "authors": [
+    "Velagapudi P",
+    "Turagam M"
+   ],
+   "journal": "JACC. Case reports",
+   "journal_abbrev": "JACC Case Rep",
+   "ta": "JACC Case Rep",
+   "date": "2026-12-09",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jaccas.2026.111375",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164479/",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.111375",
+   "topics": [
+    "advhf"
+   ],
+   "kind": "Editorial",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43154727",
+   "title": "#WordsMatter: Maintaining Humility in the Casting Away of HFmrEF",
+   "authors": [
+    "Lala A",
+    "Mentz RJ"
+   ],
+   "journal": "Journal of cardiac failure",
+   "journal_abbrev": "J Card Fail",
+   "ta": "J Card Fail",
+   "date": "2026-12",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.cardfail.2026.11.003",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154727/",
+   "url": "https://doi.org/10.1016/j.cardfail.2026.11.003",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Editorial",
+   "family": "Heart failure, transplant & MCS"
+  },
+  {
+   "pmid": "43149192",
+   "title": "Different Paths, Same SUMMIT: Sex Differences in Obesity-Related HFpEF",
+   "authors": [
+    "Lau ES",
+    "Ho JE"
+   ],
+   "journal": "JACC. Heart failure",
+   "journal_abbrev": "JACC Heart Fail",
+   "ta": "JACC Heart Fail",
+   "date": "2026-12",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jchf.2026.103496",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149192/",
+   "url": "https://doi.org/10.1016/j.jchf.2026.103496",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Editorial",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43142342",
+   "title": "Sex Differences in CTEPH: Distinct Phenotypes, Shared Outcomes, and Unanswered Questions",
+   "authors": [
+    "Zhang S",
+    "Zhai Z"
+   ],
+   "journal": "JACC. Asia",
+   "journal_abbrev": "JACC Asia",
+   "ta": "JACC Asia",
+   "date": "2026-11-26",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jacasi.2026.10.022",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142342/",
+   "url": "https://doi.org/10.1016/j.jacasi.2026.10.022",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Editorial",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43141746",
+   "title": "Noninvasive Assessment of Pulmonary Hypertension: A Step Forward or Back to the Roots?",
+   "authors": [
+    "Maeder MT",
+    "Rizas KD"
+   ],
+   "journal": "CHEST pulmonary",
+   "journal_abbrev": "CHEST Pulm",
+   "ta": "CHEST Pulm",
+   "date": "2026-09-18",
+   "pub_types": [
+    "Editorial"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.chpulm.2026.100305",
+   "pmc": "PMC13835559",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43141746/",
+   "url": "https://doi.org/10.1016/j.chpulm.2026.100305",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Editorial",
+   "family": "Respiratory / pulmonary vascular"
+  },
+  {
+   "pmid": "43154295",
+   "title": "You Can't Have One Without the Other: Clarifying the Role of Diastolic Assessment in Pulmonary Hypertension",
+   "authors": [
+    "Mukherjee M",
+    "Mathai SC"
+   ],
+   "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+   "journal_abbrev": "J Am Soc Echocardiogr",
+   "ta": "J Am Soc Echocardiogr",
+   "date": "2026-12-08",
+   "pub_types": [
+    "Letter"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.echo.2026.11.024",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154295/",
+   "url": "https://doi.org/10.1016/j.echo.2026.11.024",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Letter",
+   "family": "Other cardiology & physiology"
+  },
+  {
+   "pmid": "43148626",
+   "title": "Reply to You Can't Have One Without the Other: Clarifying the Role of Diastolic Assessment in Pulmonary Hypertension",
+   "authors": [
+    "Nagueh SF",
+    "Sanborn DY",
+    "Oh JK",
+    "Anderson B",
+    "Billick K",
+    "Derumeaux G",
+    "Inoue K",
+    "Klein A",
+    "Koulogiannis K",
+    "Mitchell C",
+    "Shah AM",
+    "Sharma K",
+    "Smiseth OA",
+    "Tsang TSM"
+   ],
+   "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+   "journal_abbrev": "J Am Soc Echocardiogr",
+   "ta": "J Am Soc Echocardiogr",
+   "date": "2026-12-07",
+   "pub_types": [
+    "Letter"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.echo.2026.12.001",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148626/",
+   "url": "https://doi.org/10.1016/j.echo.2026.12.001",
+   "topics": [
+    "ph"
+   ],
+   "kind": "Letter",
+   "family": "Other cardiology & physiology"
+  },
+  {
+   "pmid": "43134139",
+   "title": "Letter by Bellicini Regarding Article, \"Multimodal Framework of Left Heart-Pulmonary Vascular Remodeling Underlying Right Ventricular Failure in PH-HFpEF\"",
+   "authors": [
+    "Bellicini MG"
+   ],
+   "journal": "Circulation. Heart failure",
+   "journal_abbrev": "Circ Heart Fail",
+   "ta": "Circ Heart Fail",
+   "date": "2026-12-04",
+   "pub_types": [
+    "Letter"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1161/CIRCHEARTFAILURE.126.015104",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43134139/",
+   "url": "https://doi.org/10.1161/CIRCHEARTFAILURE.126.015104",
+   "topics": [
+    "hfpef"
+   ],
+   "kind": "Letter",
+   "family": "Circulation / AHA"
+  },
+  {
+   "pmid": "43149129",
+   "title": "Reply: Effective RVEF in Tricuspid Regurgitation: Numerical Coherence Before Clinical Thresholding",
+   "authors": [
+    "Zhang RS",
+    "RoyChoudhury A",
+    "Kim J"
+   ],
+   "journal": "JACC. Cardiovascular imaging",
+   "journal_abbrev": "JACC Cardiovasc Imaging",
+   "ta": "JACC Cardiovasc Imaging",
+   "date": "2026-12",
+   "pub_types": [
+    "Letter"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jcmg.2026.09.015",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149129/",
+   "url": "https://doi.org/10.1016/j.jcmg.2026.09.015",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Letter",
+   "family": "JACC"
+  },
+  {
+   "pmid": "43149128",
+   "title": "Effective RVEF in Tricuspid Regurgitation: Numerical Coherence Before Clinical Thresholding",
+   "authors": [
+    "Zhu X"
+   ],
+   "journal": "JACC. Cardiovascular imaging",
+   "journal_abbrev": "JACC Cardiovasc Imaging",
+   "ta": "JACC Cardiovasc Imaging",
+   "date": "2026-12",
+   "pub_types": [
+    "Letter"
+   ],
+   "abstract": [],
+   "conclusion": "",
+   "doi": "10.1016/j.jcmg.2026.08.020",
+   "pmc": "",
+   "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149128/",
+   "url": "https://doi.org/10.1016/j.jcmg.2026.08.020",
+   "topics": [
+    "tr"
+   ],
+   "kind": "Letter",
+   "family": "JACC"
+  }
+ ],
+ "warnings": [
+  "Circ Cardiovasc Qual Outcomes: no PubMed records in the last 120 days — check the NLM abbreviation in config.yaml"
+ ]
+}
